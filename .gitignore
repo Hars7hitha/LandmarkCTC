@@ -1,0 +1,29 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Dataset recordings and derived landmark caches are not distributed here.
+data/raw/
+data/landmarks/
+data_sd/
+data/*
+!data/splits.csv
+!data/vocab.json
+
+# Keep only the three checkpoints used by the default demo.
+runs/*
+!runs/fin_s0/
+!runs/fin_s1/
+!runs/fin_s2/
+runs/fin_s0/*
+runs/fin_s1/*
+runs/fin_s2/*
+!runs/fin_s0/best.pt
+!runs/fin_s1/best.pt
+!runs/fin_s2/best.pt
+
+# Local media and generated visualizations/results.
+*.mp4
+data/*.png
+results_fold_*.txt

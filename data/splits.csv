@@ -1,0 +1,684 @@
+path,rel,text,signer,kind,stem,is_sentence,npz,n_frames,split
+data\raw\ISL\Videos_Sentence_Level\are you free today\are you free today (2).mp4,are you free today\are you free today (2).mp4,are you free today,S1,video,are you free today (2),True,00000.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\are you free today\are you free today.mp4,are you free today\are you free today.mp4,are you free today,S3,video,are you free today,True,00001.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\are you free today\free (2).MP4,are you free today\free (2).MP4,are you free today,S5,video,free (2),False,00002.npz,78,train
+data\raw\ISL\Videos_Sentence_Level\are you free today\free (3).MP4,are you free today\free (3).MP4,are you free today,S7,video,free (3),False,00003.npz,98,train
+data\raw\ISL\Videos_Sentence_Level\are you free today\free (4).MP4,are you free today\free (4).MP4,are you free today,S4,video,free (4),False,00004.npz,82,val
+data\raw\ISL\Videos_Sentence_Level\are you free today\free (5).MP4,are you free today\free (5).MP4,are you free today,S6,video,free (5),False,00005.npz,117,train
+data\raw\ISL\Videos_Sentence_Level\are you free today\free.MP4,are you free today\free.MP4,are you free today,S2,video,free,False,00006.npz,101,test
+data\raw\ISL\Videos_Sentence_Level\are you hiding something\are you hiding something (2).mp4,are you hiding something\are you hiding something (2).mp4,are you hiding something,S1,video,are you hiding something (2),True,00007.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\are you hiding something\are you hiding something.mp4,are you hiding something\are you hiding something.mp4,are you hiding something,S3,video,are you hiding something,True,00008.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\are you hiding something\MVI_6209.MP4,are you hiding something\MVI_6209.MP4,are you hiding something,S6,video,MVI_6209,True,00009.npz,95,train
+data\raw\ISL\Videos_Sentence_Level\are you hiding something\MVI_6507.MP4,are you hiding something\MVI_6507.MP4,are you hiding something,S2,video,MVI_6507,True,00010.npz,83,test
+data\raw\ISL\Videos_Sentence_Level\are you hiding something\MVI_6685.MP4,are you hiding something\MVI_6685.MP4,are you hiding something,S5,video,MVI_6685,True,00011.npz,87,train
+data\raw\ISL\Videos_Sentence_Level\are you hiding something\MVI_6817.MP4,are you hiding something\MVI_6817.MP4,are you hiding something,S7,video,MVI_6817,True,00012.npz,101,train
+data\raw\ISL\Videos_Sentence_Level\are you hiding something\MVI_6958.MP4,are you hiding something\MVI_6958.MP4,are you hiding something,S4,video,MVI_6958,True,00013.npz,106,val
+data\raw\ISL\Videos_Sentence_Level\bring water for me\bring water for me (1).MP4,bring water for me\bring water for me (1).MP4,bring water for me,S2,video,bring water for me (1),True,00014.npz,116,test
+data\raw\ISL\Videos_Sentence_Level\bring water for me\bring water for me (3).MP4,bring water for me\bring water for me (3).MP4,bring water for me,S5,video,bring water for me (3),True,00015.npz,91,train
+data\raw\ISL\Videos_Sentence_Level\bring water for me\bring water for me (4).MP4,bring water for me\bring water for me (4).MP4,bring water for me,S7,video,bring water for me (4),True,00016.npz,90,train
+data\raw\ISL\Videos_Sentence_Level\bring water for me\bring water for me (5).MP4,bring water for me\bring water for me (5).MP4,bring water for me,S4,video,bring water for me (5),True,00017.npz,98,val
+data\raw\ISL\Videos_Sentence_Level\bring water for me\bring water for me (6).mp4,bring water for me\bring water for me (6).mp4,bring water for me,S1,video,bring water for me (6),True,00018.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\bring water for me\bring water for me (7).mp4,bring water for me\bring water for me (7).mp4,bring water for me,S3,video,bring water for me (7),True,00019.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\bring water for me\bring water for me (8).MP4,bring water for me\bring water for me (8).MP4,bring water for me,S6,video,bring water for me (8),True,00020.npz,97,train
+data\raw\ISL\Videos_Sentence_Level\can i help you\can i help you (2).mp4,can i help you\can i help you (2).mp4,can i help you,S1,video,can i help you (2),True,00021.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\can i help you\can i help you.mp4,can i help you\can i help you.mp4,can i help you,S3,video,can i help you,True,00022.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\can i help you\cannot help.MP4,can i help you\cannot help.MP4,can i help you,S5,video,cannot help,False,00023.npz,95,train
+data\raw\ISL\Videos_Sentence_Level\can i help you\help (2).MP4,can i help you\help (2).MP4,can i help you,S5,video,help (2),False,00024.npz,76,train
+data\raw\ISL\Videos_Sentence_Level\can i help you\help (3).MP4,can i help you\help (3).MP4,can i help you,S7,video,help (3),False,00025.npz,105,train
+data\raw\ISL\Videos_Sentence_Level\can i help you\help (4).MP4,can i help you\help (4).MP4,can i help you,S4,video,help (4),False,00026.npz,92,val
+data\raw\ISL\Videos_Sentence_Level\can i help you\help (5).MP4,can i help you\help (5).MP4,can i help you,S6,video,help (5),False,00027.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\can i help you\help.MP4,can i help you\help.MP4,can i help you,S2,video,help,False,00028.npz,110,test
+data\raw\ISL\Videos_Sentence_Level\can you repeat that please\can you repeat that please (1).MP4,can you repeat that please\can you repeat that please (1).MP4,can you repeat that please,S6,video,can you repeat that please (1),True,00029.npz,110,train
+data\raw\ISL\Videos_Sentence_Level\can you repeat that please\can you repeat that please (3).MP4,can you repeat that please\can you repeat that please (3).MP4,can you repeat that please,S2,video,can you repeat that please (3),True,00030.npz,109,test
+data\raw\ISL\Videos_Sentence_Level\can you repeat that please\can you repeat that please (4).MP4,can you repeat that please\can you repeat that please (4).MP4,can you repeat that please,S5,video,can you repeat that please (4),True,00031.npz,92,train
+data\raw\ISL\Videos_Sentence_Level\can you repeat that please\can you repeat that please (5).MP4,can you repeat that please\can you repeat that please (5).MP4,can you repeat that please,S7,video,can you repeat that please (5),True,00032.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\can you repeat that please\can you repeat that please (6).MP4,can you repeat that please\can you repeat that please (6).MP4,can you repeat that please,S4,video,can you repeat that please (6),True,00033.npz,101,val
+data\raw\ISL\Videos_Sentence_Level\can you repeat that please\can you repeat that please (7).mp4,can you repeat that please\can you repeat that please (7).mp4,can you repeat that please,S1,video,can you repeat that please (7),True,00034.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\can you repeat that please\can you repeat that please (8).mp4,can you repeat that please\can you repeat that please (8).mp4,can you repeat that please,S3,video,can you repeat that please (8),True,00035.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\comb your hair\comb (2).MP4,comb your hair\comb (2).MP4,comb your hair,S5,video,comb (2),False,00036.npz,91,train
+data\raw\ISL\Videos_Sentence_Level\comb your hair\comb (3).MP4,comb your hair\comb (3).MP4,comb your hair,S7,video,comb (3),False,00037.npz,140,train
+data\raw\ISL\Videos_Sentence_Level\comb your hair\comb (4).MP4,comb your hair\comb (4).MP4,comb your hair,S4,video,comb (4),False,00038.npz,98,val
+data\raw\ISL\Videos_Sentence_Level\comb your hair\comb (5).MP4,comb your hair\comb (5).MP4,comb your hair,S6,video,comb (5),False,00039.npz,98,train
+data\raw\ISL\Videos_Sentence_Level\comb your hair\comb your hair (2).mp4,comb your hair\comb your hair (2).mp4,comb your hair,S1,video,comb your hair (2),True,00040.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\comb your hair\comb your hair.mp4,comb your hair\comb your hair.mp4,comb your hair,S3,video,comb your hair,True,00041.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\comb your hair\comb.MP4,comb your hair\comb.MP4,comb your hair,S2,video,comb,False,00042.npz,128,test
+data\raw\ISL\Videos_Sentence_Level\congratulations\congratulations (2).mp4,congratulations\congratulations (2).mp4,congratulations,S3,video,congratulations (2),True,00043.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\congratulations\congratulations (3).MP4,congratulations\congratulations (3).MP4,congratulations,S7,video,congratulations (3),True,00044.npz,81,train
+data\raw\ISL\Videos_Sentence_Level\congratulations\congratulations (4).MP4,congratulations\congratulations (4).MP4,congratulations,S4,video,congratulations (4),True,00045.npz,62,val
+data\raw\ISL\Videos_Sentence_Level\congratulations\congratulations (5).MP4,congratulations\congratulations (5).MP4,congratulations,S6,video,congratulations (5),True,00046.npz,90,train
+data\raw\ISL\Videos_Sentence_Level\congratulations\congratulations (6).MP4,congratulations\congratulations (6).MP4,congratulations,S5,video,congratulations (6),True,00047.npz,63,train
+data\raw\ISL\Videos_Sentence_Level\congratulations\congratulations (7).MP4,congratulations\congratulations (7).MP4,congratulations,S2,video,congratulations (7),True,00048.npz,54,test
+data\raw\ISL\Videos_Sentence_Level\congratulations\congratulations.mp4,congratulations\congratulations.mp4,congratulations,S1,video,congratulations,True,00049.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\could you please talk slower\could you please talk slower (1).mp4,could you please talk slower\could you please talk slower (1).mp4,could you please talk slower,S1,video,could you please talk slower (1),True,00050.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\could you please talk slower\could you please talk slower (2).mp4,could you please talk slower\could you please talk slower (2).mp4,could you please talk slower,S3,video,could you please talk slower (2),True,00051.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\could you please talk slower\could you please talk slower (3).MP4,could you please talk slower\could you please talk slower (3).MP4,could you please talk slower,S6,video,could you please talk slower (3),True,00052.npz,141,train
+data\raw\ISL\Videos_Sentence_Level\could you please talk slower\could you please talk slower (4).MP4,could you please talk slower\could you please talk slower (4).MP4,could you please talk slower,S2,video,could you please talk slower (4),True,00053.npz,119,test
+data\raw\ISL\Videos_Sentence_Level\could you please talk slower\could you please talk slower (5).MP4,could you please talk slower\could you please talk slower (5).MP4,could you please talk slower,S5,video,could you please talk slower (5),True,00054.npz,105,train
+data\raw\ISL\Videos_Sentence_Level\could you please talk slower\could you please talk slower (6).MP4,could you please talk slower\could you please talk slower (6).MP4,could you please talk slower,S7,video,could you please talk slower (6),True,00055.npz,120,train
+data\raw\ISL\Videos_Sentence_Level\could you please talk slower\could you please talk slower (7).MP4,could you please talk slower\could you please talk slower (7).MP4,could you please talk slower,S4,video,could you please talk slower (7),True,00056.npz,115,val
+data\raw\ISL\Videos_Sentence_Level\do me a favour\do me a favour (2).mp4,do me a favour\do me a favour (2).mp4,do me a favour,S3,video,do me a favour (2),True,00057.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\do me a favour\do me a favour.mp4,do me a favour\do me a favour.mp4,do me a favour,S1,video,do me a favour,True,00058.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\do me a favour\favour (2).MP4,do me a favour\favour (2).MP4,do me a favour,S5,video,favour (2),False,00059.npz,79,train
+data\raw\ISL\Videos_Sentence_Level\do me a favour\favour (3).MP4,do me a favour\favour (3).MP4,do me a favour,S7,video,favour (3),False,00060.npz,110,train
+data\raw\ISL\Videos_Sentence_Level\do me a favour\favour (4).MP4,do me a favour\favour (4).MP4,do me a favour,S4,video,favour (4),False,00061.npz,87,val
+data\raw\ISL\Videos_Sentence_Level\do me a favour\favour (5).MP4,do me a favour\favour (5).MP4,do me a favour,S6,video,favour (5),False,00062.npz,98,train
+data\raw\ISL\Videos_Sentence_Level\do me a favour\favour.MP4,do me a favour\favour.MP4,do me a favour,S2,video,favour,False,00063.npz,95,test
+data\raw\ISL\Videos_Sentence_Level\do not abuse him\abuse (2).MP4,do not abuse him\abuse (2).MP4,do not abuse him,S7,video,abuse (2),False,00064.npz,182,train
+data\raw\ISL\Videos_Sentence_Level\do not abuse him\abuse (3).MP4,do not abuse him\abuse (3).MP4,do not abuse him,S4,video,abuse (3),False,00065.npz,128,val
+data\raw\ISL\Videos_Sentence_Level\do not abuse him\abuse (4).MP4,do not abuse him\abuse (4).MP4,do not abuse him,S6,video,abuse (4),False,00066.npz,146,train
+data\raw\ISL\Videos_Sentence_Level\do not abuse him\abuse.MP4,do not abuse him\abuse.MP4,do not abuse him,S2,video,abuse,False,00067.npz,140,test
+data\raw\ISL\Videos_Sentence_Level\do not abuse him\do not abuse him (2).mp4,do not abuse him\do not abuse him (2).mp4,do not abuse him,S1,video,do not abuse him (2),True,00068.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\do not abuse him\do not abuse him.mp4,do not abuse him\do not abuse him.mp4,do not abuse him,S3,video,do not abuse him,True,00069.npz,150,train
+data\raw\ISL\Videos_Sentence_Level\do not be stubborn\do not be stubborn (2).mp4,do not be stubborn\do not be stubborn (2).mp4,do not be stubborn,S1,video,do not be stubborn (2),True,00070.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\do not be stubborn\do not be stubborn.mp4,do not be stubborn\do not be stubborn.mp4,do not be stubborn,S3,video,do not be stubborn,True,00071.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\do not be stubborn\stubborn (2).MP4,do not be stubborn\stubborn (2).MP4,do not be stubborn,S5,video,stubborn (2),False,00072.npz,130,train
+data\raw\ISL\Videos_Sentence_Level\do not be stubborn\stubborn (3).MP4,do not be stubborn\stubborn (3).MP4,do not be stubborn,S7,video,stubborn (3),False,00073.npz,158,train
+data\raw\ISL\Videos_Sentence_Level\do not be stubborn\stubborn (4).MP4,do not be stubborn\stubborn (4).MP4,do not be stubborn,S4,video,stubborn (4),False,00074.npz,122,val
+data\raw\ISL\Videos_Sentence_Level\do not be stubborn\stubborn.MP4,do not be stubborn\stubborn.MP4,do not be stubborn,S2,video,stubborn,False,00075.npz,115,test
+data\raw\ISL\Videos_Sentence_Level\do not hurt me\do not hurt me (2).mp4,do not hurt me\do not hurt me (2).mp4,do not hurt me,S1,video,do not hurt me (2),True,00076.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\do not hurt me\do not hurt me.mp4,do not hurt me\do not hurt me.mp4,do not hurt me,S3,video,do not hurt me,True,00077.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\do not hurt me\hurt me (2).MP4,do not hurt me\hurt me (2).MP4,do not hurt me,S7,video,hurt me (2),False,00078.npz,107,train
+data\raw\ISL\Videos_Sentence_Level\do not hurt me\hurt me (3).MP4,do not hurt me\hurt me (3).MP4,do not hurt me,S4,video,hurt me (3),False,00079.npz,84,val
+data\raw\ISL\Videos_Sentence_Level\do not hurt me\hurt me (4).MP4,do not hurt me\hurt me (4).MP4,do not hurt me,S6,video,hurt me (4),False,00080.npz,127,train
+data\raw\ISL\Videos_Sentence_Level\do not hurt me\hurt me.MP4,do not hurt me\hurt me.MP4,do not hurt me,S2,video,hurt me,False,00081.npz,109,test
+data\raw\ISL\Videos_Sentence_Level\do not hurt me\hurt.MP4,do not hurt me\hurt.MP4,do not hurt me,S5,video,hurt,False,00082.npz,89,train
+data\raw\ISL\Videos_Sentence_Level\do not make me angry\do not make me angry (2).mp4,do not make me angry\do not make me angry (2).mp4,do not make me angry,S1,video,do not make me angry (2),True,00083.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\do not make me angry\do not make me angry.mp4,do not make me angry\do not make me angry.mp4,do not make me angry,S3,video,do not make me angry,True,00084.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\do not make me angry\me angry (2).MP4,do not make me angry\me angry (2).MP4,do not make me angry,S5,video,me angry (2),False,00085.npz,97,train
+data\raw\ISL\Videos_Sentence_Level\do not make me angry\me angry (3).MP4,do not make me angry\me angry (3).MP4,do not make me angry,S7,video,me angry (3),False,00086.npz,108,train
+data\raw\ISL\Videos_Sentence_Level\do not make me angry\me angry (4).MP4,do not make me angry\me angry (4).MP4,do not make me angry,S4,video,me angry (4),False,00087.npz,95,val
+data\raw\ISL\Videos_Sentence_Level\do not make me angry\me angry (5).MP4,do not make me angry\me angry (5).MP4,do not make me angry,S6,video,me angry (5),False,00088.npz,91,train
+data\raw\ISL\Videos_Sentence_Level\do not make me angry\me angry.MP4,do not make me angry\me angry.MP4,do not make me angry,S2,video,me angry,False,00089.npz,100,test
+data\raw\ISL\Videos_Sentence_Level\do not take it to the heart\do not take it to the heart (2).mp4,do not take it to the heart\do not take it to the heart (2).mp4,do not take it to the heart,S1,video,do not take it to the heart (2),True,00090.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\do not take it to the heart\do not take it to the heart.mp4,do not take it to the heart\do not take it to the heart.mp4,do not take it to the heart,S3,video,do not take it to the heart,True,00091.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\do not take it to the heart\heart (2).MP4,do not take it to the heart\heart (2).MP4,do not take it to the heart,S5,video,heart (2),False,00092.npz,120,train
+data\raw\ISL\Videos_Sentence_Level\do not take it to the heart\heart (3).MP4,do not take it to the heart\heart (3).MP4,do not take it to the heart,S7,video,heart (3),False,00093.npz,122,train
+data\raw\ISL\Videos_Sentence_Level\do not take it to the heart\heart (4).MP4,do not take it to the heart\heart (4).MP4,do not take it to the heart,S4,video,heart (4),False,00094.npz,113,val
+data\raw\ISL\Videos_Sentence_Level\do not take it to the heart\heart (5).MP4,do not take it to the heart\heart (5).MP4,do not take it to the heart,S6,video,heart (5),False,00095.npz,109,train
+data\raw\ISL\Videos_Sentence_Level\do not take it to the heart\heart.MP4,do not take it to the heart\heart.MP4,do not take it to the heart,S2,video,heart,False,00096.npz,119,test
+data\raw\ISL\Videos_Sentence_Level\do not worry\do not worry (2).mp4,do not worry\do not worry (2).mp4,do not worry,S1,video,do not worry (2),True,00097.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\do not worry\do not worry.mp4,do not worry\do not worry.mp4,do not worry,S3,video,do not worry,True,00098.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\do not worry\MVI_6633.MP4,do not worry\MVI_6633.MP4,do not worry,S5,video,MVI_6633,True,00099.npz,105,train
+data\raw\ISL\Videos_Sentence_Level\do not worry\worry (2).MP4,do not worry\worry (2).MP4,do not worry,S7,video,worry (2),False,00100.npz,98,train
+data\raw\ISL\Videos_Sentence_Level\do not worry\worry (3).MP4,do not worry\worry (3).MP4,do not worry,S4,video,worry (3),False,00101.npz,88,val
+data\raw\ISL\Videos_Sentence_Level\do not worry\worry (4).MP4,do not worry\worry (4).MP4,do not worry,S6,video,worry (4),False,00102.npz,104,train
+data\raw\ISL\Videos_Sentence_Level\do not worry\worry.MP4,do not worry\worry.MP4,do not worry,S2,video,worry,False,00103.npz,97,test
+data\raw\ISL\Videos_Sentence_Level\do you need something\do you need something (2).mp4,do you need something\do you need something (2).mp4,do you need something,S1,video,do you need something (2),True,00104.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\do you need something\do you need something.mp4,do you need something\do you need something.mp4,do you need something,S3,video,do you need something,True,00105.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\do you need something\need something (2).MP4,do you need something\need something (2).MP4,do you need something,S4,video,need something (2),False,00106.npz,144,val
+data\raw\ISL\Videos_Sentence_Level\do you need something\need something.MP4,do you need something\need something.MP4,do you need something,S5,video,need something,False,00107.npz,157,train
+data\raw\ISL\Videos_Sentence_Level\do you need something\something (2).MP4,do you need something\something (2).MP4,do you need something,S7,video,something (2),False,00108.npz,101,train
+data\raw\ISL\Videos_Sentence_Level\do you need something\something (3).MP4,do you need something\something (3).MP4,do you need something,S6,video,something (3),False,00109.npz,140,train
+data\raw\ISL\Videos_Sentence_Level\do you need something\something.MP4,do you need something\something.MP4,do you need something,S2,video,something,False,00110.npz,113,test
+data\raw\ISL\Videos_Sentence_Level\go and sleep\go and sleep (2).mp4,go and sleep\go and sleep (2).mp4,go and sleep,S1,video,go and sleep (2),True,00111.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\go and sleep\go and sleep.mp4,go and sleep\go and sleep.mp4,go and sleep,S3,video,go and sleep,True,00112.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\go and sleep\sleep (2).MP4,go and sleep\sleep (2).MP4,go and sleep,S5,video,sleep (2),False,00113.npz,143,train
+data\raw\ISL\Videos_Sentence_Level\go and sleep\sleep (3).MP4,go and sleep\sleep (3).MP4,go and sleep,S5,video,sleep (3),False,00114.npz,67,train
+data\raw\ISL\Videos_Sentence_Level\go and sleep\sleep (4).MP4,go and sleep\sleep (4).MP4,go and sleep,S7,video,sleep (4),False,00115.npz,89,train
+data\raw\ISL\Videos_Sentence_Level\go and sleep\sleep (5).MP4,go and sleep\sleep (5).MP4,go and sleep,S4,video,sleep (5),False,00116.npz,99,val
+data\raw\ISL\Videos_Sentence_Level\go and sleep\sleep (6).MP4,go and sleep\sleep (6).MP4,go and sleep,S6,video,sleep (6),False,00117.npz,89,train
+data\raw\ISL\Videos_Sentence_Level\go and sleep\sleep.MP4,go and sleep\sleep.MP4,go and sleep,S2,video,sleep,False,00118.npz,102,test
+data\raw\ISL\Videos_Sentence_Level\had your food\food (2).MP4,had your food\food (2).MP4,had your food,S2,video,food (2),False,00119.npz,89,test
+data\raw\ISL\Videos_Sentence_Level\had your food\food (3).MP4,had your food\food (3).MP4,had your food,S4,video,food (3),False,00120.npz,87,val
+data\raw\ISL\Videos_Sentence_Level\had your food\food (4).MP4,had your food\food (4).MP4,had your food,S6,video,food (4),False,00121.npz,101,train
+data\raw\ISL\Videos_Sentence_Level\had your food\food (5).MP4,had your food\food (5).MP4,had your food,S5,video,food (5),False,00122.npz,93,train
+data\raw\ISL\Videos_Sentence_Level\had your food\food.MP4,had your food\food.MP4,had your food,S7,video,food,False,00123.npz,91,train
+data\raw\ISL\Videos_Sentence_Level\had your food\had your food (2).mp4,had your food\had your food (2).mp4,had your food,S1,video,had your food (2),True,00124.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\had your food\had your food.mp4,had your food\had your food.mp4,had your food,S3,video,had your food,True,00125.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\he came by train\he came by train (2).mp4,he came by train\he came by train (2).mp4,he came by train,S3,video,he came by train (2),True,00126.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\he came by train\he came by train.mp4,he came by train\he came by train.mp4,he came by train,S1,video,he came by train,True,00127.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\he came by train\train (2).MP4,he came by train\train (2).MP4,he came by train,S5,video,train (2),False,00128.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\he came by train\train (3).MP4,he came by train\train (3).MP4,he came by train,S7,video,train (3),False,00129.npz,116,train
+data\raw\ISL\Videos_Sentence_Level\he came by train\train (4).MP4,he came by train\train (4).MP4,he came by train,S4,video,train (4),False,00130.npz,106,val
+data\raw\ISL\Videos_Sentence_Level\he came by train\train (5).MP4,he came by train\train (5).MP4,he came by train,S6,video,train (5),False,00131.npz,127,train
+data\raw\ISL\Videos_Sentence_Level\he came by train\train.MP4,he came by train\train.MP4,he came by train,S2,video,train,False,00132.npz,112,test
+data\raw\ISL\Videos_Sentence_Level\He is going into the room\he is going into the room (2).mp4,He is going into the room\he is going into the room (2).mp4,he is going into the room,S1,video,he is going into the room (2),True,00133.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\He is going into the room\he is going into the room.mp4,He is going into the room\he is going into the room.mp4,he is going into the room,S3,video,he is going into the room,True,00134.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\He is going into the room\MVI_6503.MP4,He is going into the room\MVI_6503.MP4,he is going into the room,S2,video,MVI_6503,True,00135.npz,130,test
+data\raw\ISL\Videos_Sentence_Level\He is going into the room\room (2).MP4,He is going into the room\room (2).MP4,he is going into the room,S7,video,room (2),False,00136.npz,146,train
+data\raw\ISL\Videos_Sentence_Level\He is going into the room\room (3).MP4,He is going into the room\room (3).MP4,he is going into the room,S4,video,room (3),False,00137.npz,114,val
+data\raw\ISL\Videos_Sentence_Level\He is going into the room\room (4).MP4,He is going into the room\room (4).MP4,he is going into the room,S6,video,room (4),False,00138.npz,128,train
+data\raw\ISL\Videos_Sentence_Level\He is going into the room\room.MP4,He is going into the room\room.MP4,he is going into the room,S5,video,room,False,00139.npz,113,train
+data\raw\ISL\Videos_Sentence_Level\he is on the way\he is on the way (2).mp4,he is on the way\he is on the way (2).mp4,he is on the way,S1,video,he is on the way (2),True,00140.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\he is on the way\he is on the way.mp4,he is on the way\he is on the way.mp4,he is on the way,S3,video,he is on the way,True,00141.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\he is on the way\way (2).MP4,he is on the way\way (2).MP4,he is on the way,S7,video,way (2),False,00142.npz,114,train
+data\raw\ISL\Videos_Sentence_Level\he is on the way\way (3).MP4,he is on the way\way (3).MP4,he is on the way,S4,video,way (3),False,00143.npz,118,val
+data\raw\ISL\Videos_Sentence_Level\he is on the way\way (4).MP4,he is on the way\way (4).MP4,he is on the way,S6,video,way (4),False,00144.npz,91,train
+data\raw\ISL\Videos_Sentence_Level\he is on the way\way.MP4,he is on the way\way.MP4,he is on the way,S2,video,way,False,00145.npz,86,test
+data\raw\ISL\Videos_Sentence_Level\he she is my friend\friend (2).MP4,he she is my friend\friend (2).MP4,he she is my friend,S7,video,friend (2),False,00146.npz,83,train
+data\raw\ISL\Videos_Sentence_Level\he she is my friend\friend (3).MP4,he she is my friend\friend (3).MP4,he she is my friend,S4,video,friend (3),False,00147.npz,76,val
+data\raw\ISL\Videos_Sentence_Level\he she is my friend\friend (4).MP4,he she is my friend\friend (4).MP4,he she is my friend,S6,video,friend (4),False,00148.npz,94,train
+data\raw\ISL\Videos_Sentence_Level\he she is my friend\friend.MP4,he she is my friend\friend.MP4,he she is my friend,S5,video,friend,False,00149.npz,78,train
+data\raw\ISL\Videos_Sentence_Level\he she is my friend\heshe is my friend.mp4,he she is my friend\heshe is my friend.mp4,he she is my friend,S1,video,heshe is my friend,False,00150.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\he she is my friend\MVI_6500.MP4,he she is my friend\MVI_6500.MP4,he she is my friend,S2,video,MVI_6500,True,00151.npz,90,test
+data\raw\ISL\Videos_Sentence_Level\he she is my friend\she is my friend.mp4,he she is my friend\she is my friend.mp4,he she is my friend,S3,video,she is my friend,False,00152.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\he would be coming today\he would be coming today (2).mp4,he would be coming today\he would be coming today (2).mp4,he would be coming today,S1,video,he would be coming today (2),True,00153.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\he would be coming today\he would be coming today.mp4,he would be coming today\he would be coming today.mp4,he would be coming today,S3,video,he would be coming today,True,00154.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\he would be coming today\today (2).MP4,he would be coming today\today (2).MP4,he would be coming today,S5,video,today (2),False,00155.npz,108,train
+data\raw\ISL\Videos_Sentence_Level\he would be coming today\today (3).MP4,he would be coming today\today (3).MP4,he would be coming today,S7,video,today (3),False,00156.npz,138,train
+data\raw\ISL\Videos_Sentence_Level\he would be coming today\today (4).MP4,he would be coming today\today (4).MP4,he would be coming today,S4,video,today (4),False,00157.npz,157,val
+data\raw\ISL\Videos_Sentence_Level\he would be coming today\today (5).MP4,he would be coming today\today (5).MP4,he would be coming today,S6,video,today (5),False,00158.npz,132,train
+data\raw\ISL\Videos_Sentence_Level\he would be coming today\today.MP4,he would be coming today\today.MP4,he would be coming today,S2,video,today,False,00159.npz,110,test
+data\raw\ISL\Videos_Sentence_Level\help me\help me (1).MP4,help me\help me (1).MP4,help me,S2,video,help me (1),True,00160.npz,104,test
+data\raw\ISL\Videos_Sentence_Level\help me\help me (3).MP4,help me\help me (3).MP4,help me,S5,video,help me (3),True,00161.npz,84,train
+data\raw\ISL\Videos_Sentence_Level\help me\help me (4).MP4,help me\help me (4).MP4,help me,S7,video,help me (4),True,00162.npz,76,train
+data\raw\ISL\Videos_Sentence_Level\help me\help me (5).MP4,help me\help me (5).MP4,help me,S4,video,help me (5),True,00163.npz,71,val
+data\raw\ISL\Videos_Sentence_Level\help me\help me (6).mp4,help me\help me (6).mp4,help me,S1,video,help me (6),True,00164.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\help me\help me (7).mp4,help me\help me (7).mp4,help me,S3,video,help me (7),True,00165.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\help me\help me (8).MP4,help me\help me (8).MP4,help me,S6,video,help me (8),True,00166.npz,98,train
+data\raw\ISL\Videos_Sentence_Level\hi how are you\hi how are you (1).mp4,hi how are you\hi how are you (1).mp4,hi how are you,S1,video,hi how are you (1),True,00167.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\hi how are you\hi how are you (2).mp4,hi how are you\hi how are you (2).mp4,hi how are you,S3,video,hi how are you (2),True,00168.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\hi how are you\hi how are you (3).MP4,hi how are you\hi how are you (3).MP4,hi how are you,S6,video,hi how are you (3),True,00169.npz,112,train
+data\raw\ISL\Videos_Sentence_Level\hi how are you\hi how are you (4).MP4,hi how are you\hi how are you (4).MP4,hi how are you,S2,video,hi how are you (4),True,00170.npz,156,test
+data\raw\ISL\Videos_Sentence_Level\hi how are you\hi how are you (5).MP4,hi how are you\hi how are you (5).MP4,hi how are you,S5,video,hi how are you (5),True,00171.npz,104,train
+data\raw\ISL\Videos_Sentence_Level\hi how are you\hi how are you (6).MP4,hi how are you\hi how are you (6).MP4,hi how are you,S7,video,hi how are you (6),True,00172.npz,108,train
+data\raw\ISL\Videos_Sentence_Level\hi how are you\hi how are you (7).MP4,hi how are you\hi how are you (7).MP4,hi how are you,S4,video,hi how are you (7),True,00173.npz,92,val
+data\raw\ISL\Videos_Sentence_Level\how are things\how are things (2).mp4,how are things\how are things (2).mp4,how are things,S1,video,how are things (2),True,00174.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\how are things\how are things.mp4,how are things\how are things.mp4,how are things,S3,video,how are things,True,00175.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\how are things\things (2).MP4,how are things\things (2).MP4,how are things,S7,video,things (2),False,00176.npz,150,train
+data\raw\ISL\Videos_Sentence_Level\how are things\things (3).MP4,how are things\things (3).MP4,how are things,S4,video,things (3),False,00177.npz,165,val
+data\raw\ISL\Videos_Sentence_Level\how are things\things (4).MP4,how are things\things (4).MP4,how are things,S6,video,things (4),False,00178.npz,186,train
+data\raw\ISL\Videos_Sentence_Level\how are things\things.MP4,how are things\things.MP4,how are things,S2,video,things,False,00179.npz,190,test
+data\raw\ISL\Videos_Sentence_Level\how can i help you\how can i help you (1).mp4,how can i help you\how can i help you (1).mp4,how can i help you,S1,video,how can i help you (1),True,00180.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\how can i help you\how can i help you (2).mp4,how can i help you\how can i help you (2).mp4,how can i help you,S3,video,how can i help you (2),True,00181.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\how can i help you\how can i help you (3).MP4,how can i help you\how can i help you (3).MP4,how can i help you,S6,video,how can i help you (3),True,00182.npz,135,train
+data\raw\ISL\Videos_Sentence_Level\how can i help you\how can i help you (4).MP4,how can i help you\how can i help you (4).MP4,how can i help you,S2,video,how can i help you (4),True,00183.npz,91,test
+data\raw\ISL\Videos_Sentence_Level\how can i help you\how can i help you (5).MP4,how can i help you\how can i help you (5).MP4,how can i help you,S5,video,how can i help you (5),True,00184.npz,86,train
+data\raw\ISL\Videos_Sentence_Level\how can i help you\how can i help you (6).MP4,how can i help you\how can i help you (6).MP4,how can i help you,S7,video,how can i help you (6),True,00185.npz,97,train
+data\raw\ISL\Videos_Sentence_Level\how can i help you\how can i help you (7).MP4,how can i help you\how can i help you (7).MP4,how can i help you,S4,video,how can i help you (7),True,00186.npz,91,val
+data\raw\ISL\Videos_Sentence_Level\how can i trust you\how can i trust you (2).mp4,how can i trust you\how can i trust you (2).mp4,how can i trust you,S1,video,how can i trust you (2),True,00187.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\how can i trust you\how can i trust you.mp4,how can i trust you\how can i trust you.mp4,how can i trust you,S3,video,how can i trust you,True,00188.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\how can i trust you\trust (2).MP4,how can i trust you\trust (2).MP4,how can i trust you,S5,video,trust (2),False,00189.npz,96,train
+data\raw\ISL\Videos_Sentence_Level\how can i trust you\trust (3).MP4,how can i trust you\trust (3).MP4,how can i trust you,S7,video,trust (3),False,00190.npz,156,train
+data\raw\ISL\Videos_Sentence_Level\how can i trust you\trust (4).MP4,how can i trust you\trust (4).MP4,how can i trust you,S4,video,trust (4),False,00191.npz,124,val
+data\raw\ISL\Videos_Sentence_Level\how can i trust you\trust (5).MP4,how can i trust you\trust (5).MP4,how can i trust you,S6,video,trust (5),False,00192.npz,114,train
+data\raw\ISL\Videos_Sentence_Level\how can i trust you\trust.MP4,how can i trust you\trust.MP4,how can i trust you,S2,video,trust,False,00193.npz,117,test
+data\raw\ISL\Videos_Sentence_Level\how dare you\dare (2).MP4,how dare you\dare (2).MP4,how dare you,S5,video,dare (2),False,00194.npz,77,train
+data\raw\ISL\Videos_Sentence_Level\how dare you\dare (3).MP4,how dare you\dare (3).MP4,how dare you,S7,video,dare (3),False,00195.npz,95,train
+data\raw\ISL\Videos_Sentence_Level\how dare you\dare (4).MP4,how dare you\dare (4).MP4,how dare you,S4,video,dare (4),False,00196.npz,79,val
+data\raw\ISL\Videos_Sentence_Level\how dare you\dare (5).MP4,how dare you\dare (5).MP4,how dare you,S6,video,dare (5),False,00197.npz,90,train
+data\raw\ISL\Videos_Sentence_Level\how dare you\dare.MP4,how dare you\dare.MP4,how dare you,S2,video,dare,False,00198.npz,93,test
+data\raw\ISL\Videos_Sentence_Level\how dare you\how dare you (2).mp4,how dare you\how dare you (2).mp4,how dare you,S1,video,how dare you (2),True,00199.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\how dare you\how dare you.mp4,how dare you\how dare you.mp4,how dare you,S3,video,how dare you,True,00200.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\how old are you\how old are you (1).mp4,how old are you\how old are you (1).mp4,how old are you,S1,video,how old are you (1),True,00201.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\how old are you\how old are you (2).mp4,how old are you\how old are you (2).mp4,how old are you,S3,video,how old are you (2),True,00202.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\how old are you\how old are you (3).MP4,how old are you\how old are you (3).MP4,how old are you,S6,video,how old are you (3),True,00203.npz,111,train
+data\raw\ISL\Videos_Sentence_Level\how old are you\how old are you (4).MP4,how old are you\how old are you (4).MP4,how old are you,S2,video,how old are you (4),True,00204.npz,109,test
+data\raw\ISL\Videos_Sentence_Level\how old are you\how old are you (5).MP4,how old are you\how old are you (5).MP4,how old are you,S5,video,how old are you (5),True,00205.npz,97,train
+data\raw\ISL\Videos_Sentence_Level\how old are you\how old are you (6).MP4,how old are you\how old are you (6).MP4,how old are you,S7,video,how old are you (6),True,00206.npz,81,train
+data\raw\ISL\Videos_Sentence_Level\how old are you\how old are you (7).MP4,how old are you\how old are you (7).MP4,how old are you,S4,video,how old are you (7),True,00207.npz,87,val
+data\raw\ISL\Videos_Sentence_Level\i am (age)\i am (age) (1).MP4,i am (age)\i am (age) (1).MP4,i am age,S6,video,i am (age) (1),True,00208.npz,86,train
+data\raw\ISL\Videos_Sentence_Level\i am (age)\i am (age) (2).MP4,i am (age)\i am (age) (2).MP4,i am age,S2,video,i am (age) (2),True,00209.npz,74,test
+data\raw\ISL\Videos_Sentence_Level\i am (age)\i am (age) (3).MP4,i am (age)\i am (age) (3).MP4,i am age,S5,video,i am (age) (3),True,00210.npz,63,train
+data\raw\ISL\Videos_Sentence_Level\i am (age)\i am (age) (4).MP4,i am (age)\i am (age) (4).MP4,i am age,S7,video,i am (age) (4),True,00211.npz,72,train
+data\raw\ISL\Videos_Sentence_Level\i am (age)\i am (age) (5).MP4,i am (age)\i am (age) (5).MP4,i am age,S4,video,i am (age) (5),True,00212.npz,66,val
+data\raw\ISL\Videos_Sentence_Level\i am (age)\i am (age) (6).mp4,i am (age)\i am (age) (6).mp4,i am age,S3,video,i am (age) (6),True,00213.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am afraid of that\afraid (2).MP4,i am afraid of that\afraid (2).MP4,i am afraid of that,S5,video,afraid (2),False,00214.npz,122,train
+data\raw\ISL\Videos_Sentence_Level\i am afraid of that\afraid (3).MP4,i am afraid of that\afraid (3).MP4,i am afraid of that,S7,video,afraid (3),False,00215.npz,151,train
+data\raw\ISL\Videos_Sentence_Level\i am afraid of that\afraid (4).MP4,i am afraid of that\afraid (4).MP4,i am afraid of that,S4,video,afraid (4),False,00216.npz,110,val
+data\raw\ISL\Videos_Sentence_Level\i am afraid of that\afraid (5).MP4,i am afraid of that\afraid (5).MP4,i am afraid of that,S6,video,afraid (5),False,00217.npz,118,train
+data\raw\ISL\Videos_Sentence_Level\i am afraid of that\afraid.MP4,i am afraid of that\afraid.MP4,i am afraid of that,S2,video,afraid,False,00218.npz,124,test
+data\raw\ISL\Videos_Sentence_Level\i am afraid of that\i am afraid of that (2).mp4,i am afraid of that\i am afraid of that (2).mp4,i am afraid of that,S3,video,i am afraid of that (2),True,00219.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am afraid of that\i am afraid of that.mp4,i am afraid of that\i am afraid of that.mp4,i am afraid of that,S1,video,i am afraid of that,True,00220.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am crying\i am crying (2).mp4,i am crying\i am crying (2).mp4,i am crying,S3,video,i am crying (2),True,00221.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am crying\i am crying (3).MP4,i am crying\i am crying (3).MP4,i am crying,S7,video,i am crying (3),True,00222.npz,96,train
+data\raw\ISL\Videos_Sentence_Level\i am crying\i am crying (4).MP4,i am crying\i am crying (4).MP4,i am crying,S4,video,i am crying (4),True,00223.npz,77,val
+data\raw\ISL\Videos_Sentence_Level\i am crying\i am crying (5).MP4,i am crying\i am crying (5).MP4,i am crying,S6,video,i am crying (5),True,00224.npz,98,train
+data\raw\ISL\Videos_Sentence_Level\i am crying\i am crying (6).MP4,i am crying\i am crying (6).MP4,i am crying,S5,video,i am crying (6),True,00225.npz,111,train
+data\raw\ISL\Videos_Sentence_Level\i am crying\i am crying (7).MP4,i am crying\i am crying (7).MP4,i am crying,S2,video,i am crying (7),True,00226.npz,82,test
+data\raw\ISL\Videos_Sentence_Level\i am crying\i am crying.mp4,i am crying\i am crying.mp4,i am crying,S1,video,i am crying,True,00227.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am feeling bored\bored (2).MP4,i am feeling bored\bored (2).MP4,i am feeling bored,S5,video,bored (2),False,00228.npz,74,train
+data\raw\ISL\Videos_Sentence_Level\i am feeling bored\bored (3).MP4,i am feeling bored\bored (3).MP4,i am feeling bored,S7,video,bored (3),False,00229.npz,122,train
+data\raw\ISL\Videos_Sentence_Level\i am feeling bored\bored (4).MP4,i am feeling bored\bored (4).MP4,i am feeling bored,S4,video,bored (4),False,00230.npz,119,val
+data\raw\ISL\Videos_Sentence_Level\i am feeling bored\bored (5).MP4,i am feeling bored\bored (5).MP4,i am feeling bored,S6,video,bored (5),False,00231.npz,101,train
+data\raw\ISL\Videos_Sentence_Level\i am feeling bored\bored.MP4,i am feeling bored\bored.MP4,i am feeling bored,S2,video,bored,False,00232.npz,96,test
+data\raw\ISL\Videos_Sentence_Level\i am feeling bored\i am feeling bored (2).mp4,i am feeling bored\i am feeling bored (2).mp4,i am feeling bored,S1,video,i am feeling bored (2),True,00233.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\i am feeling bored\i am feeling bored.mp4,i am feeling bored\i am feeling bored.mp4,i am feeling bored,S3,video,i am feeling bored,True,00234.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am feeling cold\cold (2).MP4,i am feeling cold\cold (2).MP4,i am feeling cold,S5,video,cold (2),False,00235.npz,77,train
+data\raw\ISL\Videos_Sentence_Level\i am feeling cold\cold (3).MP4,i am feeling cold\cold (3).MP4,i am feeling cold,S7,video,cold (3),False,00236.npz,83,train
+data\raw\ISL\Videos_Sentence_Level\i am feeling cold\cold (4).MP4,i am feeling cold\cold (4).MP4,i am feeling cold,S4,video,cold (4),False,00237.npz,81,val
+data\raw\ISL\Videos_Sentence_Level\i am feeling cold\cold (5).MP4,i am feeling cold\cold (5).MP4,i am feeling cold,S6,video,cold (5),False,00238.npz,82,train
+data\raw\ISL\Videos_Sentence_Level\i am feeling cold\cold.MP4,i am feeling cold\cold.MP4,i am feeling cold,S2,video,cold,False,00239.npz,76,test
+data\raw\ISL\Videos_Sentence_Level\i am feeling cold\i am feeling cold (2).mp4,i am feeling cold\i am feeling cold (2).mp4,i am feeling cold,S1,video,i am feeling cold (2),True,00240.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am feeling cold\i am feeling cold.mp4,i am feeling cold\i am feeling cold.mp4,i am feeling cold,S3,video,i am feeling cold,True,00241.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am fine. thank you sir\fine thank (2).MP4,i am fine. thank you sir\fine thank (2).MP4,i am fine thank you sir,S5,video,fine thank (2),False,00242.npz,109,train
+data\raw\ISL\Videos_Sentence_Level\i am fine. thank you sir\fine thank (3).MP4,i am fine. thank you sir\fine thank (3).MP4,i am fine thank you sir,S7,video,fine thank (3),False,00243.npz,138,train
+data\raw\ISL\Videos_Sentence_Level\i am fine. thank you sir\fine thank (4).MP4,i am fine. thank you sir\fine thank (4).MP4,i am fine thank you sir,S4,video,fine thank (4),False,00244.npz,102,val
+data\raw\ISL\Videos_Sentence_Level\i am fine. thank you sir\fine thank (5).MP4,i am fine. thank you sir\fine thank (5).MP4,i am fine thank you sir,S6,video,fine thank (5),False,00245.npz,129,train
+data\raw\ISL\Videos_Sentence_Level\i am fine. thank you sir\fine thank.MP4,i am fine. thank you sir\fine thank.MP4,i am fine thank you sir,S2,video,fine thank,False,00246.npz,132,test
+data\raw\ISL\Videos_Sentence_Level\i am fine. thank you sir\i am fine. thank you sir (2).mp4,i am fine. thank you sir\i am fine. thank you sir (2).mp4,i am fine thank you sir,S3,video,i am fine. thank you sir (2),True,00247.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am fine. thank you sir\i am fine. thank you sir.mp4,i am fine. thank you sir\i am fine. thank you sir.mp4,i am fine thank you sir,S1,video,i am fine. thank you sir,True,00248.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am hungry\i am hungry   (1).mp4,i am hungry\i am hungry   (1).mp4,i am hungry,S3,video,i am hungry   (1),True,00249.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am hungry\i am hungry   (2).mp4,i am hungry\i am hungry   (2).mp4,i am hungry,S1,video,i am hungry   (2),True,00250.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am hungry\i am hungry   (3).MP4,i am hungry\i am hungry   (3).MP4,i am hungry,S6,video,i am hungry   (3),True,00251.npz,103,train
+data\raw\ISL\Videos_Sentence_Level\i am hungry\i am hungry   (4).MP4,i am hungry\i am hungry   (4).MP4,i am hungry,S2,video,i am hungry   (4),True,00252.npz,127,test
+data\raw\ISL\Videos_Sentence_Level\i am hungry\i am hungry   (5).MP4,i am hungry\i am hungry   (5).MP4,i am hungry,S5,video,i am hungry   (5),True,00253.npz,106,train
+data\raw\ISL\Videos_Sentence_Level\i am hungry\i am hungry   (6).MP4,i am hungry\i am hungry   (6).MP4,i am hungry,S7,video,i am hungry   (6),True,00254.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\i am hungry\i am hungry   (7).MP4,i am hungry\i am hungry   (7).MP4,i am hungry,S4,video,i am hungry   (7),True,00255.npz,104,val
+data\raw\ISL\Videos_Sentence_Level\i am in dilemma what to do\dilemma (2).MP4,i am in dilemma what to do\dilemma (2).MP4,i am in dilemma what to do,S5,video,dilemma (2),False,00256.npz,153,train
+data\raw\ISL\Videos_Sentence_Level\i am in dilemma what to do\dilemma (3).MP4,i am in dilemma what to do\dilemma (3).MP4,i am in dilemma what to do,S7,video,dilemma (3),False,00257.npz,183,train
+data\raw\ISL\Videos_Sentence_Level\i am in dilemma what to do\dilemma (4).MP4,i am in dilemma what to do\dilemma (4).MP4,i am in dilemma what to do,S4,video,dilemma (4),False,00258.npz,192,val
+data\raw\ISL\Videos_Sentence_Level\i am in dilemma what to do\dilemma (5).MP4,i am in dilemma what to do\dilemma (5).MP4,i am in dilemma what to do,S6,video,dilemma (5),False,00259.npz,141,train
+data\raw\ISL\Videos_Sentence_Level\i am in dilemma what to do\dilemma.MP4,i am in dilemma what to do\dilemma.MP4,i am in dilemma what to do,S2,video,dilemma,False,00260.npz,168,test
+data\raw\ISL\Videos_Sentence_Level\i am in dilemma what to do\i am in dilemma what to do (2).mp4,i am in dilemma what to do\i am in dilemma what to do (2).mp4,i am in dilemma what to do,S1,video,i am in dilemma what to do (2),True,00261.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am in dilemma what to do\i am in dilemma what to do.mp4,i am in dilemma what to do\i am in dilemma what to do.mp4,i am in dilemma what to do,S3,video,i am in dilemma what to do,True,00262.npz,125,train
+data\raw\ISL\Videos_Sentence_Level\i am not really sure\i am not really sure (2).mp4,i am not really sure\i am not really sure (2).mp4,i am not really sure,S1,video,i am not really sure (2),True,00263.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am not really sure\i am not really sure.mp4,i am not really sure\i am not really sure.mp4,i am not really sure,S3,video,i am not really sure,True,00264.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am not really sure\MVI_6546.MP4,i am not really sure\MVI_6546.MP4,i am not really sure,S5,video,MVI_6546,True,00265.npz,78,train
+data\raw\ISL\Videos_Sentence_Level\i am not really sure\really sure (2).MP4,i am not really sure\really sure (2).MP4,i am not really sure,S7,video,really sure (2),False,00266.npz,103,train
+data\raw\ISL\Videos_Sentence_Level\i am not really sure\really sure (3).MP4,i am not really sure\really sure (3).MP4,i am not really sure,S4,video,really sure (3),False,00267.npz,81,val
+data\raw\ISL\Videos_Sentence_Level\i am not really sure\really sure (4).MP4,i am not really sure\really sure (4).MP4,i am not really sure,S6,video,really sure (4),False,00268.npz,95,train
+data\raw\ISL\Videos_Sentence_Level\i am not really sure\really sure.MP4,i am not really sure\really sure.MP4,i am not really sure,S2,video,really sure,False,00269.npz,100,test
+data\raw\ISL\Videos_Sentence_Level\i am really grateful\i am really grateful (2).mp4,i am really grateful\i am really grateful (2).mp4,i am really grateful,S1,video,i am really grateful (2),True,00270.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am really grateful\i am really grateful.mp4,i am really grateful\i am really grateful.mp4,i am really grateful,S3,video,i am really grateful,True,00271.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am really grateful\MVI_6104.MP4,i am really grateful\MVI_6104.MP4,i am really grateful,S6,video,MVI_6104,True,00272.npz,133,train
+data\raw\ISL\Videos_Sentence_Level\i am really grateful\MVI_6395.MP4,i am really grateful\MVI_6395.MP4,i am really grateful,S2,video,MVI_6395,True,00273.npz,131,test
+data\raw\ISL\Videos_Sentence_Level\i am really grateful\MVI_6539.MP4,i am really grateful\MVI_6539.MP4,i am really grateful,S5,video,MVI_6539,True,00274.npz,93,train
+data\raw\ISL\Videos_Sentence_Level\i am really grateful\MVI_6721.MP4,i am really grateful\MVI_6721.MP4,i am really grateful,S7,video,MVI_6721,True,00275.npz,120,train
+data\raw\ISL\Videos_Sentence_Level\i am really grateful\MVI_6849.MP4,i am really grateful\MVI_6849.MP4,i am really grateful,S4,video,MVI_6849,True,00276.npz,110,val
+data\raw\ISL\Videos_Sentence_Level\i am sitting in the class\i am sitting in the class (2).mp4,i am sitting in the class\i am sitting in the class (2).mp4,i am sitting in the class,S1,video,i am sitting in the class (2),True,00277.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am sitting in the class\i am sitting in the class.mp4,i am sitting in the class\i am sitting in the class.mp4,i am sitting in the class,S3,video,i am sitting in the class,True,00278.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\i am sitting in the class\sitting (2).MP4,i am sitting in the class\sitting (2).MP4,i am sitting in the class,S5,video,sitting (2),False,00279.npz,160,train
+data\raw\ISL\Videos_Sentence_Level\i am sitting in the class\sitting (3).MP4,i am sitting in the class\sitting (3).MP4,i am sitting in the class,S7,video,sitting (3),False,00280.npz,173,train
+data\raw\ISL\Videos_Sentence_Level\i am sitting in the class\sitting (4).MP4,i am sitting in the class\sitting (4).MP4,i am sitting in the class,S4,video,sitting (4),False,00281.npz,177,val
+data\raw\ISL\Videos_Sentence_Level\i am sitting in the class\sitting (5).MP4,i am sitting in the class\sitting (5).MP4,i am sitting in the class,S6,video,sitting (5),False,00282.npz,176,train
+data\raw\ISL\Videos_Sentence_Level\i am sitting in the class\sitting.MP4,i am sitting in the class\sitting.MP4,i am sitting in the class,S2,video,sitting,False,00283.npz,149,test
+data\raw\ISL\Videos_Sentence_Level\i am so sorry to hear that\i am so sorry to hear that (2).mp4,i am so sorry to hear that\i am so sorry to hear that (2).mp4,i am so sorry to hear that,S1,video,i am so sorry to hear that (2),True,00284.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\i am so sorry to hear that\i am so sorry to hear that.mp4,i am so sorry to hear that\i am so sorry to hear that.mp4,i am so sorry to hear that,S3,video,i am so sorry to hear that,True,00285.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am so sorry to hear that\sorry hear (2).MP4,i am so sorry to hear that\sorry hear (2).MP4,i am so sorry to hear that,S5,video,sorry hear (2),False,00286.npz,88,train
+data\raw\ISL\Videos_Sentence_Level\i am so sorry to hear that\sorry hear (3).MP4,i am so sorry to hear that\sorry hear (3).MP4,i am so sorry to hear that,S7,video,sorry hear (3),False,00287.npz,131,train
+data\raw\ISL\Videos_Sentence_Level\i am so sorry to hear that\sorry hear (4).MP4,i am so sorry to hear that\sorry hear (4).MP4,i am so sorry to hear that,S4,video,sorry hear (4),False,00288.npz,115,val
+data\raw\ISL\Videos_Sentence_Level\i am so sorry to hear that\sorry hear (5).MP4,i am so sorry to hear that\sorry hear (5).MP4,i am so sorry to hear that,S6,video,sorry hear (5),False,00289.npz,113,train
+data\raw\ISL\Videos_Sentence_Level\i am so sorry to hear that\sorry hear.MP4,i am so sorry to hear that\sorry hear.MP4,i am so sorry to hear that,S2,video,sorry hear,False,00290.npz,123,test
+data\raw\ISL\Videos_Sentence_Level\i am suffering from fever\fever (2).MP4,i am suffering from fever\fever (2).MP4,i am suffering from fever,S5,video,fever (2),False,00291.npz,72,train
+data\raw\ISL\Videos_Sentence_Level\i am suffering from fever\fever (3).MP4,i am suffering from fever\fever (3).MP4,i am suffering from fever,S7,video,fever (3),False,00292.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\i am suffering from fever\fever (4).MP4,i am suffering from fever\fever (4).MP4,i am suffering from fever,S4,video,fever (4),False,00293.npz,101,val
+data\raw\ISL\Videos_Sentence_Level\i am suffering from fever\fever (5).MP4,i am suffering from fever\fever (5).MP4,i am suffering from fever,S6,video,fever (5),False,00294.npz,97,train
+data\raw\ISL\Videos_Sentence_Level\i am suffering from fever\fever.MP4,i am suffering from fever\fever.MP4,i am suffering from fever,S2,video,fever,False,00295.npz,98,test
+data\raw\ISL\Videos_Sentence_Level\i am suffering from fever\i am suffering from fever (2).mp4,i am suffering from fever\i am suffering from fever (2).mp4,i am suffering from fever,S1,video,i am suffering from fever (2),True,00296.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am suffering from fever\i am suffering from fever.mp4,i am suffering from fever\i am suffering from fever.mp4,i am suffering from fever,S3,video,i am suffering from fever,True,00297.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am tired\i am tired (2).mp4,i am tired\i am tired (2).mp4,i am tired,S1,video,i am tired (2),True,00298.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am tired\i am tired.mp4,i am tired\i am tired.mp4,i am tired,S3,video,i am tired,True,00299.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am tired\tired (2).MP4,i am tired\tired (2).MP4,i am tired,S5,video,tired (2),False,00300.npz,95,train
+data\raw\ISL\Videos_Sentence_Level\i am tired\tired (3).MP4,i am tired\tired (3).MP4,i am tired,S7,video,tired (3),False,00301.npz,102,train
+data\raw\ISL\Videos_Sentence_Level\i am tired\tired (4).MP4,i am tired\tired (4).MP4,i am tired,S4,video,tired (4),False,00302.npz,74,val
+data\raw\ISL\Videos_Sentence_Level\i am tired\tired (5).MP4,i am tired\tired (5).MP4,i am tired,S6,video,tired (5),False,00303.npz,116,train
+data\raw\ISL\Videos_Sentence_Level\i am tired\tired.MP4,i am tired\tired.MP4,i am tired,S2,video,tired,False,00304.npz,105,test
+data\raw\ISL\Videos_Sentence_Level\i am very happy\i am very happy (2).mp4,i am very happy\i am very happy (2).mp4,i am very happy,S1,video,i am very happy (2),True,00305.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i am very happy\i am very happy.mp4,i am very happy\i am very happy.mp4,i am very happy,S3,video,i am very happy,True,00306.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i am very happy\very happy (2).MP4,i am very happy\very happy (2).MP4,i am very happy,S7,video,very happy (2),False,00307.npz,87,train
+data\raw\ISL\Videos_Sentence_Level\i am very happy\very happy (3).MP4,i am very happy\very happy (3).MP4,i am very happy,S4,video,very happy (3),False,00308.npz,74,val
+data\raw\ISL\Videos_Sentence_Level\i am very happy\very happy (4).MP4,i am very happy\very happy (4).MP4,i am very happy,S6,video,very happy (4),False,00309.npz,110,train
+data\raw\ISL\Videos_Sentence_Level\i am very happy\very happy.MP4,i am very happy\very happy.MP4,i am very happy,S2,video,very happy,False,00310.npz,89,test
+data\raw\ISL\Videos_Sentence_Level\i can not help you there\i can not help you there (2).mp4,i can not help you there\i can not help you there (2).mp4,i can not help you there,S1,video,i can not help you there (2),True,00311.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i can not help you there\i can not help you there.mp4,i can not help you there\i can not help you there.mp4,i can not help you there,S3,video,i can not help you there,True,00312.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\i can not help you there\MVI_6109.MP4,i can not help you there\MVI_6109.MP4,i can not help you there,S6,video,MVI_6109,True,00313.npz,128,train
+data\raw\ISL\Videos_Sentence_Level\i can not help you there\MVI_6399.MP4,i can not help you there\MVI_6399.MP4,i can not help you there,S2,video,MVI_6399,True,00314.npz,109,test
+data\raw\ISL\Videos_Sentence_Level\i can not help you there\MVI_6545.MP4,i can not help you there\MVI_6545.MP4,i can not help you there,S5,video,MVI_6545,True,00315.npz,94,train
+data\raw\ISL\Videos_Sentence_Level\i can not help you there\MVI_6725.MP4,i can not help you there\MVI_6725.MP4,i can not help you there,S7,video,MVI_6725,True,00316.npz,101,train
+data\raw\ISL\Videos_Sentence_Level\i can not help you there\MVI_6854.MP4,i can not help you there\MVI_6854.MP4,i can not help you there,S4,video,MVI_6854,True,00317.npz,86,val
+data\raw\ISL\Videos_Sentence_Level\i do not agree\agree (2).MP4,i do not agree\agree (2).MP4,i do not agree,S5,video,agree (2),False,00318.npz,102,train
+data\raw\ISL\Videos_Sentence_Level\i do not agree\agree (3).MP4,i do not agree\agree (3).MP4,i do not agree,S7,video,agree (3),False,00319.npz,110,train
+data\raw\ISL\Videos_Sentence_Level\i do not agree\agree (4).MP4,i do not agree\agree (4).MP4,i do not agree,S4,video,agree (4),False,00320.npz,110,val
+data\raw\ISL\Videos_Sentence_Level\i do not agree\agree (5).MP4,i do not agree\agree (5).MP4,i do not agree,S6,video,agree (5),False,00321.npz,130,train
+data\raw\ISL\Videos_Sentence_Level\i do not agree\agree.MP4,i do not agree\agree.MP4,i do not agree,S2,video,agree,False,00322.npz,100,test
+data\raw\ISL\Videos_Sentence_Level\i do not agree\i do not agree (2).mp4,i do not agree\i do not agree (2).mp4,i do not agree,S1,video,i do not agree (2),True,00323.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i do not agree\i do not agree.mp4,i do not agree\i do not agree.mp4,i do not agree,S3,video,i do not agree,True,00324.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i do not like it\hate (2).MP4,i do not like it\hate (2).MP4,i do not like it,S5,video,hate (2),False,00325.npz,88,train
+data\raw\ISL\Videos_Sentence_Level\i do not like it\hate (3).MP4,i do not like it\hate (3).MP4,i do not like it,S7,video,hate (3),False,00326.npz,104,train
+data\raw\ISL\Videos_Sentence_Level\i do not like it\hate (4).MP4,i do not like it\hate (4).MP4,i do not like it,S6,video,hate (4),False,00327.npz,109,train
+data\raw\ISL\Videos_Sentence_Level\i do not like it\hate it.MP4,i do not like it\hate it.MP4,i do not like it,S4,video,hate it,False,00328.npz,105,val
+data\raw\ISL\Videos_Sentence_Level\i do not like it\hate.MP4,i do not like it\hate.MP4,i do not like it,S2,video,hate,False,00329.npz,110,test
+data\raw\ISL\Videos_Sentence_Level\i do not like it\i do not like it.mp4,i do not like it\i do not like it.mp4,i do not like it,S3,video,i do not like it,True,00331.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\i do not mean it\i do not mean it (3).mp4,i do not mean it\i do not mean it (3).mp4,i do not mean it,S1,video,i do not mean it (3),True,00332.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i do not mean it\i do not mean it.mp4,i do not mean it\i do not mean it.mp4,i do not mean it,S3,video,i do not mean it,True,00333.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\i do not mean it\mean (2).MP4,i do not mean it\mean (2).MP4,i do not mean it,S5,video,mean (2),False,00334.npz,149,train
+data\raw\ISL\Videos_Sentence_Level\i do not mean it\mean (3).MP4,i do not mean it\mean (3).MP4,i do not mean it,S7,video,mean (3),False,00335.npz,125,train
+data\raw\ISL\Videos_Sentence_Level\i do not mean it\mean (4).MP4,i do not mean it\mean (4).MP4,i do not mean it,S4,video,mean (4),False,00336.npz,107,val
+data\raw\ISL\Videos_Sentence_Level\i do not mean it\mean (5).MP4,i do not mean it\mean (5).MP4,i do not mean it,S6,video,mean (5),False,00337.npz,173,train
+data\raw\ISL\Videos_Sentence_Level\i do not mean it\mean.MP4,i do not mean it\mean.MP4,i do not mean it,S2,video,mean,False,00338.npz,105,test
+data\raw\ISL\Videos_Sentence_Level\i enjoyed a lot\enjoy (2).MP4,i enjoyed a lot\enjoy (2).MP4,i enjoyed a lot,S4,video,enjoy (2),False,00340.npz,83,val
+data\raw\ISL\Videos_Sentence_Level\i enjoyed a lot\enjoy.MP4,i enjoyed a lot\enjoy.MP4,i enjoyed a lot,S5,video,enjoy,False,00341.npz,71,train
+data\raw\ISL\Videos_Sentence_Level\i enjoyed a lot\enjoyed (2).MP4,i enjoyed a lot\enjoyed (2).MP4,i enjoyed a lot,S5,video,enjoyed (2),False,00342.npz,96,train
+data\raw\ISL\Videos_Sentence_Level\i enjoyed a lot\enjoyed (3).MP4,i enjoyed a lot\enjoyed (3).MP4,i enjoyed a lot,S7,video,enjoyed (3),False,00343.npz,112,train
+data\raw\ISL\Videos_Sentence_Level\i enjoyed a lot\enjoyed (4).MP4,i enjoyed a lot\enjoyed (4).MP4,i enjoyed a lot,S6,video,enjoyed (4),False,00344.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\i enjoyed a lot\enjoyed.MP4,i enjoyed a lot\enjoyed.MP4,i enjoyed a lot,S2,video,enjoyed,False,00345.npz,94,test
+data\raw\ISL\Videos_Sentence_Level\i enjoyed a lot\i enjoyed a lot (2).mp4,i enjoyed a lot\i enjoyed a lot (2).mp4,i enjoyed a lot,S1,video,i enjoyed a lot (2),True,00346.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i enjoyed a lot\i enjoyed a lot.mp4,i enjoyed a lot\i enjoyed a lot.mp4,i enjoyed a lot,S3,video,i enjoyed a lot,True,00347.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i got hurt\got hurt (2).MP4,i got hurt\got hurt (2).MP4,i got hurt,S5,video,got hurt (2),False,00348.npz,95,train
+data\raw\ISL\Videos_Sentence_Level\i got hurt\got hurt (3).MP4,i got hurt\got hurt (3).MP4,i got hurt,S7,video,got hurt (3),False,00349.npz,106,train
+data\raw\ISL\Videos_Sentence_Level\i got hurt\got hurt (4).MP4,i got hurt\got hurt (4).MP4,i got hurt,S4,video,got hurt (4),False,00350.npz,95,val
+data\raw\ISL\Videos_Sentence_Level\i got hurt\got hurt (5).MP4,i got hurt\got hurt (5).MP4,i got hurt,S6,video,got hurt (5),False,00351.npz,120,train
+data\raw\ISL\Videos_Sentence_Level\i got hurt\got hurt.MP4,i got hurt\got hurt.MP4,i got hurt,S2,video,got hurt,False,00352.npz,97,test
+data\raw\ISL\Videos_Sentence_Level\i got hurt\i got hurt (2).mp4,i got hurt\i got hurt (2).mp4,i got hurt,S3,video,i got hurt (2),True,00353.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i got hurt\i got hurt.mp4,i got hurt\i got hurt.mp4,i got hurt,S1,video,i got hurt,True,00354.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i like you i love you\i love you (2).mp4,i like you i love you\i love you (2).mp4,i like you i love you,S1,video,i love you (2),False,00355.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i like you i love you\i love you.mp4,i like you i love you\i love you.mp4,i like you i love you,S3,video,i love you,False,00356.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i like you i love you\love.MP4,i like you i love you\love.MP4,i like you i love you,S7,video,love,False,00357.npz,97,train
+data\raw\ISL\Videos_Sentence_Level\i like you i love you\MVI_6207.MP4,i like you i love you\MVI_6207.MP4,i like you i love you,S6,video,MVI_6207,True,00358.npz,76,train
+data\raw\ISL\Videos_Sentence_Level\i like you i love you\MVI_6505.MP4,i like you i love you\MVI_6505.MP4,i like you i love you,S2,video,MVI_6505,True,00359.npz,76,test
+data\raw\ISL\Videos_Sentence_Level\i like you i love you\MVI_6682.MP4,i like you i love you\MVI_6682.MP4,i like you i love you,S5,video,MVI_6682,True,00360.npz,79,train
+data\raw\ISL\Videos_Sentence_Level\i like you i love you\MVI_6814.MP4,i like you i love you\MVI_6814.MP4,i like you i love you,S7,video,MVI_6814,True,00361.npz,97,train
+data\raw\ISL\Videos_Sentence_Level\i like you i love you\MVI_6956.MP4,i like you i love you\MVI_6956.MP4,i like you i love you,S4,video,MVI_6956,True,00362.npz,77,val
+data\raw\ISL\Videos_Sentence_Level\i need water\i need water 1.mp4,i need water\i need water 1.mp4,i need water,S3,video,i need water 1,False,00363.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i need water\i need water 2.mp4,i need water\i need water 2.mp4,i need water,S1,video,i need water 2,False,00364.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i need water\i need water 3.MP4,i need water\i need water 3.MP4,i need water,S2,video,i need water 3,False,00365.npz,125,test
+data\raw\ISL\Videos_Sentence_Level\i need water\i need water 4.MP4,i need water\i need water 4.MP4,i need water,S5,video,i need water 4,False,00366.npz,98,train
+data\raw\ISL\Videos_Sentence_Level\i need water\i need water 5.MP4,i need water\i need water 5.MP4,i need water,S7,video,i need water 5,False,00367.npz,106,train
+data\raw\ISL\Videos_Sentence_Level\i need water\i need water 6.MP4,i need water\i need water 6.MP4,i need water,S4,video,i need water 6,False,00368.npz,133,val
+data\raw\ISL\Videos_Sentence_Level\i need water\i need water 7.MP4,i need water\i need water 7.MP4,i need water,S6,video,i need water 7,False,00369.npz,131,train
+data\raw\ISL\Videos_Sentence_Level\i promise\i promise (2).mp4,i promise\i promise (2).mp4,i promise,S1,video,i promise (2),True,00370.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i promise\i promise.mp4,i promise\i promise.mp4,i promise,S3,video,i promise,True,00371.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i promise\promise (2).MP4,i promise\promise (2).MP4,i promise,S5,video,promise (2),False,00372.npz,109,train
+data\raw\ISL\Videos_Sentence_Level\i promise\promise (3).MP4,i promise\promise (3).MP4,i promise,S7,video,promise (3),False,00373.npz,94,train
+data\raw\ISL\Videos_Sentence_Level\i promise\promise (4).MP4,i promise\promise (4).MP4,i promise,S4,video,promise (4),False,00374.npz,95,val
+data\raw\ISL\Videos_Sentence_Level\i promise\promise (5).MP4,i promise\promise (5).MP4,i promise,S6,video,promise (5),False,00375.npz,91,train
+data\raw\ISL\Videos_Sentence_Level\i promise\promise.MP4,i promise\promise.MP4,i promise,S2,video,promise,False,00376.npz,88,test
+data\raw\ISL\Videos_Sentence_Level\i really appreciate it\i really appreciate it (1).mp4,i really appreciate it\i really appreciate it (1).mp4,i really appreciate it,S1,video,i really appreciate it (1),True,00377.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i really appreciate it\i really appreciate it (2).mp4,i really appreciate it\i really appreciate it (2).mp4,i really appreciate it,S3,video,i really appreciate it (2),True,00378.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i really appreciate it\i really appreciate it (3).MP4,i really appreciate it\i really appreciate it (3).MP4,i really appreciate it,S6,video,i really appreciate it (3),True,00379.npz,105,train
+data\raw\ISL\Videos_Sentence_Level\i really appreciate it\i really appreciate it (4).MP4,i really appreciate it\i really appreciate it (4).MP4,i really appreciate it,S2,video,i really appreciate it (4),True,00380.npz,116,test
+data\raw\ISL\Videos_Sentence_Level\i really appreciate it\i really appreciate it (5).MP4,i really appreciate it\i really appreciate it (5).MP4,i really appreciate it,S5,video,i really appreciate it (5),True,00381.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\i really appreciate it\i really appreciate it (6).MP4,i really appreciate it\i really appreciate it (6).MP4,i really appreciate it,S7,video,i really appreciate it (6),True,00382.npz,93,train
+data\raw\ISL\Videos_Sentence_Level\i really appreciate it\i really appreciate it (7).MP4,i really appreciate it\i really appreciate it (7).MP4,i really appreciate it,S4,video,i really appreciate it (7),True,00383.npz,90,val
+data\raw\ISL\Videos_Sentence_Level\i somehow got to know about it\i somehow got to know about it..mp4,i somehow got to know about it\i somehow got to know about it..mp4,i somehow got to know about it,S3,video,i somehow got to know about it.,True,00384.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\i somehow got to know about it\i somehow got to know about it.mp4,i somehow got to know about it\i somehow got to know about it.mp4,i somehow got to know about it,S1,video,i somehow got to know about it,True,00385.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\i somehow got to know about it\somehow (2).MP4,i somehow got to know about it\somehow (2).MP4,i somehow got to know about it,S5,video,somehow (2),False,00386.npz,104,train
+data\raw\ISL\Videos_Sentence_Level\i somehow got to know about it\somehow (3).MP4,i somehow got to know about it\somehow (3).MP4,i somehow got to know about it,S7,video,somehow (3),False,00387.npz,149,train
+data\raw\ISL\Videos_Sentence_Level\i somehow got to know about it\somehow (4).MP4,i somehow got to know about it\somehow (4).MP4,i somehow got to know about it,S4,video,somehow (4),False,00388.npz,146,val
+data\raw\ISL\Videos_Sentence_Level\i somehow got to know about it\somehow (5).MP4,i somehow got to know about it\somehow (5).MP4,i somehow got to know about it,S6,video,somehow (5),False,00389.npz,122,train
+data\raw\ISL\Videos_Sentence_Level\i somehow got to know about it\somehow.MP4,i somehow got to know about it\somehow.MP4,i somehow got to know about it,S2,video,somehow,False,00390.npz,116,test
+data\raw\ISL\Videos_Sentence_Level\i was stopped by some one\i was stopped by someone (2).mp4,i was stopped by some one\i was stopped by someone (2).mp4,i was stopped by some one,S1,video,i was stopped by someone (2),False,00391.npz,125,train
+data\raw\ISL\Videos_Sentence_Level\i was stopped by some one\i was stopped by someone.mp4,i was stopped by some one\i was stopped by someone.mp4,i was stopped by some one,S3,video,i was stopped by someone,False,00392.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\i was stopped by some one\MVI_6504.MP4,i was stopped by some one\MVI_6504.MP4,i was stopped by some one,S2,video,MVI_6504,True,00393.npz,121,test
+data\raw\ISL\Videos_Sentence_Level\i was stopped by some one\MVI_6955.MP4,i was stopped by some one\MVI_6955.MP4,i was stopped by some one,S4,video,MVI_6955,True,00394.npz,116,val
+data\raw\ISL\Videos_Sentence_Level\i was stopped by some one\stopped (2).MP4,i was stopped by some one\stopped (2).MP4,i was stopped by some one,S7,video,stopped (2),False,00395.npz,129,train
+data\raw\ISL\Videos_Sentence_Level\i was stopped by some one\stopped (3).MP4,i was stopped by some one\stopped (3).MP4,i was stopped by some one,S6,video,stopped (3),False,00396.npz,104,train
+data\raw\ISL\Videos_Sentence_Level\i was stopped by some one\stopped.MP4,i was stopped by some one\stopped.MP4,i was stopped by some one,S5,video,stopped,False,00397.npz,118,train
+data\raw\ISL\Videos_Sentence_Level\it does not make any difference to me\difference (2).MP4,it does not make any difference to me\difference (2).MP4,it does not make any difference to me,S5,video,difference (2),False,00398.npz,155,train
+data\raw\ISL\Videos_Sentence_Level\it does not make any difference to me\difference (3).MP4,it does not make any difference to me\difference (3).MP4,it does not make any difference to me,S7,video,difference (3),False,00399.npz,121,train
+data\raw\ISL\Videos_Sentence_Level\it does not make any difference to me\difference (4).MP4,it does not make any difference to me\difference (4).MP4,it does not make any difference to me,S4,video,difference (4),False,00400.npz,121,val
+data\raw\ISL\Videos_Sentence_Level\it does not make any difference to me\difference (5).MP4,it does not make any difference to me\difference (5).MP4,it does not make any difference to me,S6,video,difference (5),False,00401.npz,126,train
+data\raw\ISL\Videos_Sentence_Level\it does not make any difference to me\difference.MP4,it does not make any difference to me\difference.MP4,it does not make any difference to me,S2,video,difference,False,00402.npz,109,test
+data\raw\ISL\Videos_Sentence_Level\it does not make any difference to me\it does not make any difference to me (2).mp4,it does not make any difference to me\it does not make any difference to me (2).mp4,it does not make any difference to me,S3,video,it does not make any difference to me (2),True,00403.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\it does not make any difference to me\it does not make any difference to me.mp4,it does not make any difference to me\it does not make any difference to me.mp4,it does not make any difference to me,S1,video,it does not make any difference to me,True,00404.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\it was nice chatting with you\it was nice chatting with you (2).mp4,it was nice chatting with you\it was nice chatting with you (2).mp4,it was nice chatting with you,S3,video,it was nice chatting with you (2),True,00405.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\it was nice chatting with you\it was nice chatting with you.mp4,it was nice chatting with you\it was nice chatting with you.mp4,it was nice chatting with you,S1,video,it was nice chatting with you,True,00406.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\it was nice chatting with you\MVI_6107.MP4,it was nice chatting with you\MVI_6107.MP4,it was nice chatting with you,S6,video,MVI_6107,True,00407.npz,135,train
+data\raw\ISL\Videos_Sentence_Level\it was nice chatting with you\MVI_6398.MP4,it was nice chatting with you\MVI_6398.MP4,it was nice chatting with you,S2,video,MVI_6398,True,00408.npz,130,test
+data\raw\ISL\Videos_Sentence_Level\it was nice chatting with you\MVI_6542.MP4,it was nice chatting with you\MVI_6542.MP4,it was nice chatting with you,S5,video,MVI_6542,True,00409.npz,126,train
+data\raw\ISL\Videos_Sentence_Level\it was nice chatting with you\MVI_6724.MP4,it was nice chatting with you\MVI_6724.MP4,it was nice chatting with you,S7,video,MVI_6724,True,00410.npz,127,train
+data\raw\ISL\Videos_Sentence_Level\it was nice chatting with you\MVI_6853.MP4,it was nice chatting with you\MVI_6853.MP4,it was nice chatting with you,S4,video,MVI_6853,True,00411.npz,134,val
+data\raw\ISL\Videos_Sentence_Level\let him take time\let him take time (2).mp4,let him take time\let him take time (2).mp4,let him take time,S1,video,let him take time (2),True,00412.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\let him take time\let him take time.mp4,let him take time\let him take time.mp4,let him take time,S3,video,let him take time,True,00413.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\let him take time\time (2).MP4,let him take time\time (2).MP4,let him take time,S5,video,time (2),False,00414.npz,86,train
+data\raw\ISL\Videos_Sentence_Level\let him take time\time (3).MP4,let him take time\time (3).MP4,let him take time,S7,video,time (3),False,00415.npz,117,train
+data\raw\ISL\Videos_Sentence_Level\let him take time\time (4).MP4,let him take time\time (4).MP4,let him take time,S4,video,time (4),False,00416.npz,101,val
+data\raw\ISL\Videos_Sentence_Level\let him take time\time (5).MP4,let him take time\time (5).MP4,let him take time,S6,video,time (5),False,00417.npz,90,train
+data\raw\ISL\Videos_Sentence_Level\let him take time\time.MP4,let him take time\time.MP4,let him take time,S2,video,time,False,00418.npz,95,test
+data\raw\ISL\Videos_Sentence_Level\my name is xxxxxxxx\my name is xxxxxxxx (1).MP4,my name is xxxxxxxx\my name is xxxxxxxx (1).MP4,my name is xxxxxxxx,S6,video,my name is xxxxxxxx (1),True,00419.npz,86,train
+data\raw\ISL\Videos_Sentence_Level\my name is xxxxxxxx\my name is xxxxxxxx (2).MP4,my name is xxxxxxxx\my name is xxxxxxxx (2).MP4,my name is xxxxxxxx,S2,video,my name is xxxxxxxx (2),True,00420.npz,88,test
+data\raw\ISL\Videos_Sentence_Level\my name is xxxxxxxx\my name is xxxxxxxx (3).MP4,my name is xxxxxxxx\my name is xxxxxxxx (3).MP4,my name is xxxxxxxx,S5,video,my name is xxxxxxxx (3),True,00421.npz,28,train
+data\raw\ISL\Videos_Sentence_Level\my name is xxxxxxxx\my name is xxxxxxxx (4).MP4,my name is xxxxxxxx\my name is xxxxxxxx (4).MP4,my name is xxxxxxxx,S7,video,my name is xxxxxxxx (4),True,00422.npz,71,train
+data\raw\ISL\Videos_Sentence_Level\my name is xxxxxxxx\my name is xxxxxxxx (5).MP4,my name is xxxxxxxx\my name is xxxxxxxx (5).MP4,my name is xxxxxxxx,S4,video,my name is xxxxxxxx (5),True,00423.npz,67,val
+data\raw\ISL\Videos_Sentence_Level\my name is xxxxxxxx\my name is xxxxxxxx (6).mp4,my name is xxxxxxxx\my name is xxxxxxxx (6).mp4,my name is xxxxxxxx,S1,video,my name is xxxxxxxx (6),True,00424.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\my name is xxxxxxxx\my name is xxxxxxxx (7).mp4,my name is xxxxxxxx\my name is xxxxxxxx (7).mp4,my name is xxxxxxxx,S3,video,my name is xxxxxxxx (7),True,00425.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\nice to meet you\nice to meet you (1).MP4,nice to meet you\nice to meet you (1).MP4,nice to meet you,S6,video,nice to meet you (1),True,00426.npz,118,train
+data\raw\ISL\Videos_Sentence_Level\nice to meet you\nice to meet you (3).MP4,nice to meet you\nice to meet you (3).MP4,nice to meet you,S2,video,nice to meet you (3),True,00427.npz,115,test
+data\raw\ISL\Videos_Sentence_Level\nice to meet you\nice to meet you (4).MP4,nice to meet you\nice to meet you (4).MP4,nice to meet you,S5,video,nice to meet you (4),True,00428.npz,111,train
+data\raw\ISL\Videos_Sentence_Level\nice to meet you\nice to meet you (5).MP4,nice to meet you\nice to meet you (5).MP4,nice to meet you,S7,video,nice to meet you (5),True,00429.npz,128,train
+data\raw\ISL\Videos_Sentence_Level\nice to meet you\nice to meet you (6).MP4,nice to meet you\nice to meet you (6).MP4,nice to meet you,S4,video,nice to meet you (6),True,00430.npz,94,val
+data\raw\ISL\Videos_Sentence_Level\nice to meet you\nice to meet you (7).mp4,nice to meet you\nice to meet you (7).mp4,nice to meet you,S1,video,nice to meet you (7),True,00431.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\nice to meet you\nice to meet you (8).mp4,nice to meet you\nice to meet you (8).mp4,nice to meet you,S3,video,nice to meet you (8),True,00432.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\now onwards he will never hurt you\never hurt (2).MP4,now onwards he will never hurt you\never hurt (2).MP4,now onwards he will never hurt you,S5,video,never hurt (2),False,00434.npz,131,train
+data\raw\ISL\Videos_Sentence_Level\now onwards he will never hurt you\never hurt (3).MP4,now onwards he will never hurt you\never hurt (3).MP4,now onwards he will never hurt you,S7,video,never hurt (3),False,00435.npz,170,train
+data\raw\ISL\Videos_Sentence_Level\now onwards he will never hurt you\never hurt (4).MP4,now onwards he will never hurt you\never hurt (4).MP4,now onwards he will never hurt you,S4,video,never hurt (4),False,00436.npz,153,val
+data\raw\ISL\Videos_Sentence_Level\now onwards he will never hurt you\never hurt (5).MP4,now onwards he will never hurt you\never hurt (5).MP4,now onwards he will never hurt you,S6,video,never hurt (5),False,00437.npz,179,train
+data\raw\ISL\Videos_Sentence_Level\now onwards he will never hurt you\never hurt.MP4,now onwards he will never hurt you\never hurt.MP4,now onwards he will never hurt you,S2,video,never hurt,False,00438.npz,146,test
+data\raw\ISL\Videos_Sentence_Level\now onwards he will never hurt you\now onwards he will never hurt you.mp4,now onwards he will never hurt you\now onwards he will never hurt you.mp4,now onwards he will never hurt you,S1,video,now onwards he will never hurt you,True,00439.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\pour some more water into the glass\pour (2).MP4,pour some more water into the glass\pour (2).MP4,pour some more water into the glass,S5,video,pour (2),False,00440.npz,93,train
+data\raw\ISL\Videos_Sentence_Level\pour some more water into the glass\pour (3).MP4,pour some more water into the glass\pour (3).MP4,pour some more water into the glass,S7,video,pour (3),False,00441.npz,96,train
+data\raw\ISL\Videos_Sentence_Level\pour some more water into the glass\pour (4).MP4,pour some more water into the glass\pour (4).MP4,pour some more water into the glass,S4,video,pour (4),False,00442.npz,92,val
+data\raw\ISL\Videos_Sentence_Level\pour some more water into the glass\pour (5).MP4,pour some more water into the glass\pour (5).MP4,pour some more water into the glass,S6,video,pour (5),False,00443.npz,96,train
+data\raw\ISL\Videos_Sentence_Level\pour some more water into the glass\pour some more water into the glass (2).mp4,pour some more water into the glass\pour some more water into the glass (2).mp4,pour some more water into the glass,S1,video,pour some more water into the glass (2),True,00444.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\pour some more water into the glass\pour some more water into the glass.mp4,pour some more water into the glass\pour some more water into the glass.mp4,pour some more water into the glass,S3,video,pour some more water into the glass,True,00445.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\pour some more water into the glass\pour.MP4,pour some more water into the glass\pour.MP4,pour some more water into the glass,S2,video,pour,False,00446.npz,100,test
+data\raw\ISL\Videos_Sentence_Level\prepare the bed\bed (2).MP4,prepare the bed\bed (2).MP4,prepare the bed,S5,video,bed (2),False,00447.npz,96,train
+data\raw\ISL\Videos_Sentence_Level\prepare the bed\bed (3).MP4,prepare the bed\bed (3).MP4,prepare the bed,S7,video,bed (3),False,00448.npz,145,train
+data\raw\ISL\Videos_Sentence_Level\prepare the bed\bed (4).MP4,prepare the bed\bed (4).MP4,prepare the bed,S4,video,bed (4),False,00449.npz,110,val
+data\raw\ISL\Videos_Sentence_Level\prepare the bed\bed (5).MP4,prepare the bed\bed (5).MP4,prepare the bed,S6,video,bed (5),False,00450.npz,120,train
+data\raw\ISL\Videos_Sentence_Level\prepare the bed\bed.MP4,prepare the bed\bed.MP4,prepare the bed,S2,video,bed,False,00451.npz,115,test
+data\raw\ISL\Videos_Sentence_Level\prepare the bed\prepare the bed (2).mp4,prepare the bed\prepare the bed (2).mp4,prepare the bed,S1,video,prepare the bed (2),True,00452.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\prepare the bed\prepare the bed.mp4,prepare the bed\prepare the bed.mp4,prepare the bed,S3,video,prepare the bed,True,00453.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\serve the food\serve (2).MP4,serve the food\serve (2).MP4,serve the food,S5,video,serve (2),False,00454.npz,113,train
+data\raw\ISL\Videos_Sentence_Level\serve the food\serve (3).MP4,serve the food\serve (3).MP4,serve the food,S7,video,serve (3),False,00455.npz,166,train
+data\raw\ISL\Videos_Sentence_Level\serve the food\serve (4).MP4,serve the food\serve (4).MP4,serve the food,S4,video,serve (4),False,00456.npz,125,val
+data\raw\ISL\Videos_Sentence_Level\serve the food\serve (5).MP4,serve the food\serve (5).MP4,serve the food,S6,video,serve (5),False,00457.npz,112,train
+data\raw\ISL\Videos_Sentence_Level\serve the food\serve 1.MP4,serve the food\serve 1.MP4,serve the food,S5,video,serve 1,False,00458.npz,142,train
+data\raw\ISL\Videos_Sentence_Level\serve the food\serve food.MP4,serve the food\serve food.MP4,serve the food,S5,video,serve food,False,00459.npz,120,train
+data\raw\ISL\Videos_Sentence_Level\serve the food\serve the food (2).mp4,serve the food\serve the food (2).mp4,serve the food,S1,video,serve the food (2),True,00460.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\serve the food\serve the food.mp4,serve the food\serve the food.mp4,serve the food,S3,video,serve the food,True,00461.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\serve the food\serve.MP4,serve the food\serve.MP4,serve the food,S2,video,serve,False,00462.npz,126,test
+data\raw\ISL\Videos_Sentence_Level\shall we go outside\MVI_6498.MP4,shall we go outside\MVI_6498.MP4,shall we go outside,S2,video,MVI_6498,True,00463.npz,92,test
+data\raw\ISL\Videos_Sentence_Level\shall we go outside\outside (2).MP4,shall we go outside\outside (2).MP4,shall we go outside,S7,video,outside (2),False,00464.npz,107,train
+data\raw\ISL\Videos_Sentence_Level\shall we go outside\outside (3).MP4,shall we go outside\outside (3).MP4,shall we go outside,S4,video,outside (3),False,00465.npz,97,val
+data\raw\ISL\Videos_Sentence_Level\shall we go outside\outside (4).MP4,shall we go outside\outside (4).MP4,shall we go outside,S6,video,outside (4),False,00466.npz,122,train
+data\raw\ISL\Videos_Sentence_Level\shall we go outside\outside.MP4,shall we go outside\outside.MP4,shall we go outside,S5,video,outside,False,00467.npz,108,train
+data\raw\ISL\Videos_Sentence_Level\shall we go outside\shall we go outside (2).mp4,shall we go outside\shall we go outside (2).mp4,shall we go outside,S1,video,shall we go outside (2),True,00468.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\shall we go outside\shall we go outside.mp4,shall we go outside\shall we go outside.mp4,shall we go outside,S3,video,shall we go outside,True,00469.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\speak softly\softly (2).MP4,speak softly\softly (2).MP4,speak softly,S5,video,softly (2),False,00470.npz,82,train
+data\raw\ISL\Videos_Sentence_Level\speak softly\softly (3).MP4,speak softly\softly (3).MP4,speak softly,S7,video,softly (3),False,00471.npz,101,train
+data\raw\ISL\Videos_Sentence_Level\speak softly\softly (4).MP4,speak softly\softly (4).MP4,speak softly,S4,video,softly (4),False,00472.npz,84,val
+data\raw\ISL\Videos_Sentence_Level\speak softly\softly (5).MP4,speak softly\softly (5).MP4,speak softly,S6,video,softly (5),False,00473.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\speak softly\softly 1.MP4,speak softly\softly 1.MP4,speak softly,S5,video,softly 1,False,00474.npz,90,train
+data\raw\ISL\Videos_Sentence_Level\speak softly\softly.MP4,speak softly\softly.MP4,speak softly,S2,video,softly,False,00475.npz,89,test
+data\raw\ISL\Videos_Sentence_Level\speak softly\speak softly (2).mp4,speak softly\speak softly (2).mp4,speak softly,S1,video,speak softly (2),True,00476.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\speak softly\speak softly.mp4,speak softly\speak softly.mp4,speak softly,S3,video,speak softly,True,00477.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\take care of yourself\Take care (2).MP4,take care of yourself\Take care (2).MP4,take care of yourself,S5,video,Take care (2),False,00478.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\take care of yourself\take care (3).MP4,take care of yourself\take care (3).MP4,take care of yourself,S7,video,take care (3),False,00479.npz,121,train
+data\raw\ISL\Videos_Sentence_Level\take care of yourself\take care (4).MP4,take care of yourself\take care (4).MP4,take care of yourself,S4,video,take care (4),False,00480.npz,102,val
+data\raw\ISL\Videos_Sentence_Level\take care of yourself\take care (5).MP4,take care of yourself\take care (5).MP4,take care of yourself,S6,video,take care (5),False,00481.npz,120,train
+data\raw\ISL\Videos_Sentence_Level\take care of yourself\take care of yourself (2).mp4,take care of yourself\take care of yourself (2).mp4,take care of yourself,S1,video,take care of yourself (2),True,00482.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\take care of yourself\take care of yourself.mp4,take care of yourself\take care of yourself.mp4,take care of yourself,S3,video,take care of yourself,True,00483.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\take care of yourself\take care.MP4,take care of yourself\take care.MP4,take care of yourself,S2,video,take care,False,00484.npz,130,test
+data\raw\ISL\Videos_Sentence_Level\tell me truth\tell me truth (2).mp4,tell me truth\tell me truth (2).mp4,tell me truth,S1,video,tell me truth (2),True,00485.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\tell me truth\tell me truth.mp4,tell me truth\tell me truth.mp4,tell me truth,S3,video,tell me truth,True,00486.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\tell me truth\truth (2).MP4,tell me truth\truth (2).MP4,tell me truth,S7,video,truth (2),False,00487.npz,84,train
+data\raw\ISL\Videos_Sentence_Level\tell me truth\truth (3).MP4,tell me truth\truth (3).MP4,tell me truth,S4,video,truth (3),False,00488.npz,73,val
+data\raw\ISL\Videos_Sentence_Level\tell me truth\truth (4).MP4,tell me truth\truth (4).MP4,tell me truth,S6,video,truth (4),False,00489.npz,81,train
+data\raw\ISL\Videos_Sentence_Level\tell me truth\truth.MP4,tell me truth\truth.MP4,tell me truth,S2,video,truth,False,00490.npz,77,test
+data\raw\ISL\Videos_Sentence_Level\thank you so much\thank you so much (1).MP4,thank you so much\thank you so much (1).MP4,thank you so much,S6,video,thank you so much (1),True,00491.npz,108,train
+data\raw\ISL\Videos_Sentence_Level\thank you so much\thank you so much (3).MP4,thank you so much\thank you so much (3).MP4,thank you so much,S2,video,thank you so much (3),True,00492.npz,98,test
+data\raw\ISL\Videos_Sentence_Level\thank you so much\thank you so much (4).MP4,thank you so much\thank you so much (4).MP4,thank you so much,S5,video,thank you so much (4),True,00493.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\thank you so much\thank you so much (5).MP4,thank you so much\thank you so much (5).MP4,thank you so much,S7,video,thank you so much (5),True,00494.npz,81,train
+data\raw\ISL\Videos_Sentence_Level\thank you so much\thank you so much (6).MP4,thank you so much\thank you so much (6).MP4,thank you so much,S4,video,thank you so much (6),True,00495.npz,77,val
+data\raw\ISL\Videos_Sentence_Level\thank you so much\thank you so much (7).mp4,thank you so much\thank you so much (7).mp4,thank you so much,S1,video,thank you so much (7),True,00496.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\thank you so much\thank you so much (8).mp4,thank you so much\thank you so much (8).mp4,thank you so much,S3,video,thank you so much (8),True,00497.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\that is so kind of you\MVI_6106.MP4,that is so kind of you\MVI_6106.MP4,that is so kind of you,S6,video,MVI_6106,True,00498.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\that is so kind of you\MVI_6396.MP4,that is so kind of you\MVI_6396.MP4,that is so kind of you,S2,video,MVI_6396,True,00499.npz,116,test
+data\raw\ISL\Videos_Sentence_Level\that is so kind of you\MVI_6540.MP4,that is so kind of you\MVI_6540.MP4,that is so kind of you,S5,video,MVI_6540,True,00500.npz,87,train
+data\raw\ISL\Videos_Sentence_Level\that is so kind of you\MVI_6722.MP4,that is so kind of you\MVI_6722.MP4,that is so kind of you,S7,video,MVI_6722,True,00501.npz,94,train
+data\raw\ISL\Videos_Sentence_Level\that is so kind of you\MVI_6850.MP4,that is so kind of you\MVI_6850.MP4,that is so kind of you,S4,video,MVI_6850,True,00502.npz,79,val
+data\raw\ISL\Videos_Sentence_Level\that is so kind of you\that is so kind of you (2).mp4,that is so kind of you\that is so kind of you (2).mp4,that is so kind of you,S1,video,that is so kind of you (2),True,00503.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\that is so kind of you\that is so kind of you.mp4,that is so kind of you\that is so kind of you.mp4,that is so kind of you,S3,video,that is so kind of you,True,00504.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\This place is beautiful\beautiful (2).MP4,This place is beautiful\beautiful (2).MP4,this place is beautiful,S7,video,beautiful (2),False,00505.npz,128,train
+data\raw\ISL\Videos_Sentence_Level\This place is beautiful\beautiful (3).MP4,This place is beautiful\beautiful (3).MP4,this place is beautiful,S4,video,beautiful (3),False,00506.npz,95,val
+data\raw\ISL\Videos_Sentence_Level\This place is beautiful\beautiful (4).MP4,This place is beautiful\beautiful (4).MP4,this place is beautiful,S6,video,beautiful (4),False,00507.npz,112,train
+data\raw\ISL\Videos_Sentence_Level\This place is beautiful\beautiful.MP4,This place is beautiful\beautiful.MP4,this place is beautiful,S5,video,beautiful,False,00508.npz,97,train
+data\raw\ISL\Videos_Sentence_Level\This place is beautiful\MVI_6502.MP4,This place is beautiful\MVI_6502.MP4,this place is beautiful,S2,video,MVI_6502,True,00509.npz,105,test
+data\raw\ISL\Videos_Sentence_Level\This place is beautiful\this place is beautiful (2).mp4,This place is beautiful\this place is beautiful (2).mp4,this place is beautiful,S1,video,this place is beautiful (2),True,00510.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\This place is beautiful\this place is beautiful.mp4,This place is beautiful\this place is beautiful.mp4,this place is beautiful,S3,video,this place is beautiful,True,00511.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\try to understand\try to understand (2).mp4,try to understand\try to understand (2).mp4,try to understand,S1,video,try to understand (2),True,00512.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\try to understand\try to understand.mp4,try to understand\try to understand.mp4,try to understand,S3,video,try to understand,True,00513.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\try to understand\understand (2).MP4,try to understand\understand (2).MP4,try to understand,S5,video,understand (2),False,00514.npz,145,train
+data\raw\ISL\Videos_Sentence_Level\try to understand\understand (3).MP4,try to understand\understand (3).MP4,try to understand,S7,video,understand (3),False,00515.npz,139,train
+data\raw\ISL\Videos_Sentence_Level\try to understand\understand (4).MP4,try to understand\understand (4).MP4,try to understand,S4,video,understand (4),False,00516.npz,130,val
+data\raw\ISL\Videos_Sentence_Level\try to understand\understand (5).MP4,try to understand\understand (5).MP4,try to understand,S6,video,understand (5),False,00517.npz,145,train
+data\raw\ISL\Videos_Sentence_Level\try to understand\understand.MP4,try to understand\understand.MP4,try to understand,S2,video,understand,False,00518.npz,119,test
+data\raw\ISL\Videos_Sentence_Level\turn on light turn off light\turn on (2).MP4,turn on light turn off light\turn on (2).MP4,turn on light turn off light,S5,video,turn on (2),False,00519.npz,74,train
+data\raw\ISL\Videos_Sentence_Level\turn on light turn off light\turn on (3).MP4,turn on light turn off light\turn on (3).MP4,turn on light turn off light,S7,video,turn on (3),False,00520.npz,93,train
+data\raw\ISL\Videos_Sentence_Level\turn on light turn off light\turn on (4).MP4,turn on light turn off light\turn on (4).MP4,turn on light turn off light,S4,video,turn on (4),False,00521.npz,66,val
+data\raw\ISL\Videos_Sentence_Level\turn on light turn off light\turn on (5).MP4,turn on light turn off light\turn on (5).MP4,turn on light turn off light,S6,video,turn on (5),False,00522.npz,81,train
+data\raw\ISL\Videos_Sentence_Level\turn on light turn off light\turn on light turn off light.mp4,turn on light turn off light\turn on light turn off light.mp4,turn on light turn off light,S3,video,turn on light turn off light,True,00523.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\turn on light turn off light\turn on lightturn off light.mp4,turn on light turn off light\turn on lightturn off light.mp4,turn on light turn off light,S1,video,turn on lightturn off light,False,00524.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\turn on light turn off light\turn on.MP4,turn on light turn off light\turn on.MP4,turn on light turn off light,S2,video,turn on,False,00525.npz,65,test
+data\raw\ISL\Videos_Sentence_Level\we are all with you\all.MP4,we are all with you\all.MP4,we are all with you,S7,video,all,False,00526.npz,114,train
+data\raw\ISL\Videos_Sentence_Level\we are all with you\MVI_6208.MP4,we are all with you\MVI_6208.MP4,we are all with you,S6,video,MVI_6208,True,00527.npz,89,train
+data\raw\ISL\Videos_Sentence_Level\we are all with you\MVI_6506.MP4,we are all with you\MVI_6506.MP4,we are all with you,S2,video,MVI_6506,True,00528.npz,86,test
+data\raw\ISL\Videos_Sentence_Level\we are all with you\MVI_6684.MP4,we are all with you\MVI_6684.MP4,we are all with you,S5,video,MVI_6684,True,00529.npz,80,train
+data\raw\ISL\Videos_Sentence_Level\we are all with you\MVI_6957.MP4,we are all with you\MVI_6957.MP4,we are all with you,S4,video,MVI_6957,True,00530.npz,99,val
+data\raw\ISL\Videos_Sentence_Level\we are all with you\we are all with you (2).mp4,we are all with you\we are all with you (2).mp4,we are all with you,S1,video,we are all with you (2),True,00531.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\we are all with you\we are all with you.mp4,we are all with you\we are all with you.mp4,we are all with you,S3,video,we are all with you,True,00532.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\wear the shirt\shirt (2).MP4,wear the shirt\shirt (2).MP4,wear the shirt,S5,video,shirt (2),False,00533.npz,69,train
+data\raw\ISL\Videos_Sentence_Level\wear the shirt\shirt (3).MP4,wear the shirt\shirt (3).MP4,wear the shirt,S7,video,shirt (3),False,00534.npz,94,train
+data\raw\ISL\Videos_Sentence_Level\wear the shirt\shirt (4).MP4,wear the shirt\shirt (4).MP4,wear the shirt,S4,video,shirt (4),False,00535.npz,110,val
+data\raw\ISL\Videos_Sentence_Level\wear the shirt\shirt (5).MP4,wear the shirt\shirt (5).MP4,wear the shirt,S6,video,shirt (5),False,00536.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\wear the shirt\shirt.MP4,wear the shirt\shirt.MP4,wear the shirt,S2,video,shirt,False,00537.npz,82,test
+data\raw\ISL\Videos_Sentence_Level\wear the shirt\wear the shirt (2).mp4,wear the shirt\wear the shirt (2).mp4,wear the shirt,S1,video,wear the shirt (2),True,00538.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\wear the shirt\wear the shirt.mp4,wear the shirt\wear the shirt.mp4,wear the shirt,S3,video,wear the shirt,True,00539.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\what are you doing\what are you doing (1).MP4,what are you doing\what are you doing (1).MP4,what are you doing,S6,video,what are you doing (1),True,00540.npz,93,train
+data\raw\ISL\Videos_Sentence_Level\what are you doing\what are you doing (3).MP4,what are you doing\what are you doing (3).MP4,what are you doing,S2,video,what are you doing (3),True,00541.npz,92,test
+data\raw\ISL\Videos_Sentence_Level\what are you doing\what are you doing (4).MP4,what are you doing\what are you doing (4).MP4,what are you doing,S5,video,what are you doing (4),True,00542.npz,93,train
+data\raw\ISL\Videos_Sentence_Level\what are you doing\what are you doing (5).MP4,what are you doing\what are you doing (5).MP4,what are you doing,S7,video,what are you doing (5),True,00543.npz,112,train
+data\raw\ISL\Videos_Sentence_Level\what are you doing\what are you doing (6).MP4,what are you doing\what are you doing (6).MP4,what are you doing,S4,video,what are you doing (6),True,00544.npz,99,val
+data\raw\ISL\Videos_Sentence_Level\what are you doing\what are you doing (7).mp4,what are you doing\what are you doing (7).mp4,what are you doing,S1,video,what are you doing (7),True,00545.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\what are you doing\what are you doing (8).mp4,what are you doing\what are you doing (8).mp4,what are you doing,S3,video,what are you doing (8),True,00546.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\what did you tell him\MVI_6497.MP4,what did you tell him\MVI_6497.MP4,what did you tell him,S2,video,MVI_6497,True,00547.npz,83,test
+data\raw\ISL\Videos_Sentence_Level\what did you tell him\tell him (2).MP4,what did you tell him\tell him (2).MP4,what did you tell him,S7,video,tell him (2),False,00548.npz,81,train
+data\raw\ISL\Videos_Sentence_Level\what did you tell him\tell him (3).MP4,what did you tell him\tell him (3).MP4,what did you tell him,S4,video,tell him (3),False,00549.npz,106,val
+data\raw\ISL\Videos_Sentence_Level\what did you tell him\tell him (4).MP4,what did you tell him\tell him (4).MP4,what did you tell him,S6,video,tell him (4),False,00550.npz,102,train
+data\raw\ISL\Videos_Sentence_Level\what did you tell him\tell him.MP4,what did you tell him\tell him.MP4,what did you tell him,S5,video,tell him,False,00551.npz,77,train
+data\raw\ISL\Videos_Sentence_Level\what did you tell him\what did you tell him (2).mp4,what did you tell him\what did you tell him (2).mp4,what did you tell him,S1,video,what did you tell him (2),True,00552.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\what did you tell him\what did you tell him.mp4,what did you tell him\what did you tell him.mp4,what did you tell him,S3,video,what did you tell him,True,00553.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\what do you do\what do you do (1).MP4,what do you do\what do you do (1).MP4,what do you do,S2,video,what do you do (1),True,00554.npz,92,test
+data\raw\ISL\Videos_Sentence_Level\what do you do\what do you do (3).MP4,what do you do\what do you do (3).MP4,what do you do,S5,video,what do you do (3),True,00555.npz,89,train
+data\raw\ISL\Videos_Sentence_Level\what do you do\what do you do (4).MP4,what do you do\what do you do (4).MP4,what do you do,S7,video,what do you do (4),True,00556.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\what do you do\what do you do (5).MP4,what do you do\what do you do (5).MP4,what do you do,S4,video,what do you do (5),True,00557.npz,89,val
+data\raw\ISL\Videos_Sentence_Level\what do you do\what do you do (6).mp4,what do you do\what do you do (6).mp4,what do you do,S3,video,what do you do (6),True,00558.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\what do you do\what do you do (7).mp4,what do you do\what do you do (7).mp4,what do you do,S1,video,what do you do (7),True,00559.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\what do you think\what do you think (1).MP4,what do you think\what do you think (1).MP4,what do you think,S6,video,what do you think (1),True,00560.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\what do you think\what do you think (3).MP4,what do you think\what do you think (3).MP4,what do you think,S2,video,what do you think (3),True,00561.npz,79,test
+data\raw\ISL\Videos_Sentence_Level\what do you think\what do you think (4).MP4,what do you think\what do you think (4).MP4,what do you think,S5,video,what do you think (4),True,00562.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\what do you think\what do you think (5).MP4,what do you think\what do you think (5).MP4,what do you think,S7,video,what do you think (5),True,00563.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\what do you think\what do you think (6).MP4,what do you think\what do you think (6).MP4,what do you think,S4,video,what do you think (6),True,00564.npz,86,val
+data\raw\ISL\Videos_Sentence_Level\what do you think\what do you think (7).mp4,what do you think\what do you think (7).mp4,what do you think,S1,video,what do you think (7),True,00565.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\what do you think\what do you think (8).mp4,what do you think\what do you think (8).mp4,what do you think,S3,video,what do you think (8),True,00566.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\what do you want to become\become (2).MP4,what do you want to become\become (2).MP4,what do you want to become,S5,video,become (2),False,00567.npz,85,train
+data\raw\ISL\Videos_Sentence_Level\what do you want to become\become (3).MP4,what do you want to become\become (3).MP4,what do you want to become,S7,video,become (3),False,00568.npz,113,train
+data\raw\ISL\Videos_Sentence_Level\what do you want to become\become (4).MP4,what do you want to become\become (4).MP4,what do you want to become,S4,video,become (4),False,00569.npz,92,val
+data\raw\ISL\Videos_Sentence_Level\what do you want to become\become (5).MP4,what do you want to become\become (5).MP4,what do you want to become,S6,video,become (5),False,00570.npz,104,train
+data\raw\ISL\Videos_Sentence_Level\what do you want to become\become.MP4,what do you want to become\become.MP4,what do you want to become,S2,video,become,False,00571.npz,96,test
+data\raw\ISL\Videos_Sentence_Level\what do you want to become\what do you want to become (2).mp4,what do you want to become\what do you want to become (2).mp4,what do you want to become,S1,video,what do you want to become (2),True,00572.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\what do you want to become\what do you want to become.mp4,what do you want to become\what do you want to become.mp4,what do you want to become,S3,video,what do you want to become,True,00573.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\what happened\happen.MP4,what happened\happen.MP4,what happened,S4,video,happen,False,00574.npz,94,val
+data\raw\ISL\Videos_Sentence_Level\what happened\happened (2).MP4,what happened\happened (2).MP4,what happened,S7,video,happened (2),False,00575.npz,89,train
+data\raw\ISL\Videos_Sentence_Level\what happened\happened (3).MP4,what happened\happened (3).MP4,what happened,S6,video,happened (3),False,00576.npz,89,train
+data\raw\ISL\Videos_Sentence_Level\what happened\happened.MP4,what happened\happened.MP4,what happened,S5,video,happened,False,00577.npz,62,train
+data\raw\ISL\Videos_Sentence_Level\what happened\MVI_6495.MP4,what happened\MVI_6495.MP4,what happened,S2,video,MVI_6495,True,00578.npz,94,test
+data\raw\ISL\Videos_Sentence_Level\what happened\what happened.mp4,what happened\what happened.mp4,what happened,S1,video,what happened,True,00579.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\what have you planned for your career\MVI_6499.MP4,what have you planned for your career\MVI_6499.MP4,what have you planned for your career,S2,video,MVI_6499,True,00580.npz,146,test
+data\raw\ISL\Videos_Sentence_Level\what have you planned for your career\what have you planned for your career (2).mp4,what have you planned for your career\what have you planned for your career (2).mp4,what have you planned for your career,S1,video,what have you planned for your career (2),True,00581.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\what have you planned for your career\what have you planned for your career.mp4,what have you planned for your career\what have you planned for your career.mp4,what have you planned for your career,S3,video,what have you planned for your career,True,00582.npz,99,train
+data\raw\ISL\Videos_Sentence_Level\what is your phone number\what is your phone number (1).MP4,what is your phone number\what is your phone number (1).MP4,what is your phone number,S6,video,what is your phone number (1),True,00583.npz,147,train
+data\raw\ISL\Videos_Sentence_Level\what is your phone number\what is your phone number (3).MP4,what is your phone number\what is your phone number (3).MP4,what is your phone number,S2,video,what is your phone number (3),True,00584.npz,116,test
+data\raw\ISL\Videos_Sentence_Level\what is your phone number\what is your phone number (4).MP4,what is your phone number\what is your phone number (4).MP4,what is your phone number,S5,video,what is your phone number (4),True,00585.npz,138,train
+data\raw\ISL\Videos_Sentence_Level\what is your phone number\what is your phone number (5).MP4,what is your phone number\what is your phone number (5).MP4,what is your phone number,S7,video,what is your phone number (5),True,00586.npz,134,train
+data\raw\ISL\Videos_Sentence_Level\what is your phone number\what is your phone number (6).MP4,what is your phone number\what is your phone number (6).MP4,what is your phone number,S4,video,what is your phone number (6),True,00587.npz,112,val
+data\raw\ISL\Videos_Sentence_Level\what is your phone number\what is your phone number (7).mp4,what is your phone number\what is your phone number (7).mp4,what is your phone number,S1,video,what is your phone number (7),True,00588.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\what is your phone number\what is your phone number (8).mp4,what is your phone number\what is your phone number (8).mp4,what is your phone number,S3,video,what is your phone number (8),True,00589.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\what you want\what you want (1).MP4,what you want\what you want (1).MP4,what you want,S6,video,what you want (1),True,00590.npz,88,train
+data\raw\ISL\Videos_Sentence_Level\what you want\what you want (3).MP4,what you want\what you want (3).MP4,what you want,S2,video,what you want (3),True,00591.npz,92,test
+data\raw\ISL\Videos_Sentence_Level\what you want\what you want (4).MP4,what you want\what you want (4).MP4,what you want,S5,video,what you want (4),True,00592.npz,105,train
+data\raw\ISL\Videos_Sentence_Level\what you want\what you want (5).MP4,what you want\what you want (5).MP4,what you want,S7,video,what you want (5),True,00593.npz,94,train
+data\raw\ISL\Videos_Sentence_Level\what you want\what you want (6).MP4,what you want\what you want (6).MP4,what you want,S4,video,what you want (6),True,00594.npz,93,val
+data\raw\ISL\Videos_Sentence_Level\what you want\what you want (7).mp4,what you want\what you want (7).mp4,what you want,S1,video,what you want (7),True,00595.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\what you want\what you want (8).mp4,what you want\what you want (8).mp4,what you want,S3,video,what you want (8),True,00596.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\when will the train leave\leave (2).MP4,when will the train leave\leave (2).MP4,when will the train leave,S5,video,leave (2),False,00597.npz,119,train
+data\raw\ISL\Videos_Sentence_Level\when will the train leave\leave (3).MP4,when will the train leave\leave (3).MP4,when will the train leave,S7,video,leave (3),False,00598.npz,110,train
+data\raw\ISL\Videos_Sentence_Level\when will the train leave\leave (4).MP4,when will the train leave\leave (4).MP4,when will the train leave,S4,video,leave (4),False,00599.npz,107,val
+data\raw\ISL\Videos_Sentence_Level\when will the train leave\leave (5).MP4,when will the train leave\leave (5).MP4,when will the train leave,S6,video,leave (5),False,00600.npz,117,train
+data\raw\ISL\Videos_Sentence_Level\when will the train leave\leave.MP4,when will the train leave\leave.MP4,when will the train leave,S2,video,leave,False,00601.npz,121,test
+data\raw\ISL\Videos_Sentence_Level\when will the train leave\when will the train leave (2).mp4,when will the train leave\when will the train leave (2).mp4,when will the train leave,S1,video,when will the train leave (2),True,00602.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\when will the train leave\when will the train leave.mp4,when will the train leave\when will the train leave.mp4,when will the train leave,S3,video,when will the train leave,True,00603.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\where are you from\where are you from (1).MP4,where are you from\where are you from (1).MP4,where are you from,S2,video,where are you from (1),True,00604.npz,96,test
+data\raw\ISL\Videos_Sentence_Level\where are you from\where are you from (3).MP4,where are you from\where are you from (3).MP4,where are you from,S5,video,where are you from (3),True,00605.npz,95,train
+data\raw\ISL\Videos_Sentence_Level\where are you from\where are you from (4).MP4,where are you from\where are you from (4).MP4,where are you from,S7,video,where are you from (4),True,00606.npz,95,train
+data\raw\ISL\Videos_Sentence_Level\where are you from\where are you from (5).MP4,where are you from\where are you from (5).MP4,where are you from,S4,video,where are you from (5),True,00607.npz,96,val
+data\raw\ISL\Videos_Sentence_Level\where are you from\where are you from (6).mp4,where are you from\where are you from (6).mp4,where are you from,S1,video,where are you from (6),True,00608.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\where are you from\where are you from (7).mp4,where are you from\where are you from (7).mp4,where are you from,S3,video,where are you from (7),True,00609.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\which collegeschool are you from\college school (2).MP4,which collegeschool are you from\college school (2).MP4,which collegeschool are you from,S7,video,college school (2),False,00610.npz,174,train
+data\raw\ISL\Videos_Sentence_Level\which collegeschool are you from\college school (3).MP4,which collegeschool are you from\college school (3).MP4,which collegeschool are you from,S6,video,college school (3),False,00611.npz,149,train
+data\raw\ISL\Videos_Sentence_Level\which collegeschool are you from\college school.MP4,which collegeschool are you from\college school.MP4,which collegeschool are you from,S5,video,college school,False,00612.npz,141,train
+data\raw\ISL\Videos_Sentence_Level\which collegeschool are you from\school college (2).MP4,which collegeschool are you from\school college (2).MP4,which collegeschool are you from,S4,video,school college (2),False,00613.npz,192,val
+data\raw\ISL\Videos_Sentence_Level\which collegeschool are you from\school college.MP4,which collegeschool are you from\school college.MP4,which collegeschool are you from,S2,video,school college,False,00614.npz,129,test
+data\raw\ISL\Videos_Sentence_Level\which collegeschool are you from\which collegeschool are you from (2).mp4,which collegeschool are you from\which collegeschool are you from (2).mp4,which collegeschool are you from,S1,video,which collegeschool are you from (2),True,00615.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\which collegeschool are you from\which collegeschool are you from.mp4,which collegeschool are you from\which collegeschool are you from.mp4,which collegeschool are you from,S3,video,which collegeschool are you from,True,00616.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\who are you\who are you (1).MP4,who are you\who are you (1).MP4,who are you,S6,video,who are you (1),True,00617.npz,106,train
+data\raw\ISL\Videos_Sentence_Level\who are you\who are you (3).MP4,who are you\who are you (3).MP4,who are you,S2,video,who are you (3),True,00618.npz,83,test
+data\raw\ISL\Videos_Sentence_Level\who are you\who are you (4).MP4,who are you\who are you (4).MP4,who are you,S5,video,who are you (4),True,00619.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\who are you\who are you (5).MP4,who are you\who are you (5).MP4,who are you,S7,video,who are you (5),True,00620.npz,70,train
+data\raw\ISL\Videos_Sentence_Level\who are you\who are you (6).MP4,who are you\who are you (6).MP4,who are you,S4,video,who are you (6),True,00621.npz,87,val
+data\raw\ISL\Videos_Sentence_Level\who are you\who are you (7).mp4,who are you\who are you (7).mp4,who are you,S1,video,who are you (7),True,00622.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\who are you\who are you (8).mp4,who are you\who are you (8).mp4,who are you,S3,video,who are you (8),True,00623.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\why are you angry\angry (2).MP4,why are you angry\angry (2).MP4,why are you angry,S5,video,angry (2),False,00624.npz,88,train
+data\raw\ISL\Videos_Sentence_Level\why are you angry\angry (3).MP4,why are you angry\angry (3).MP4,why are you angry,S7,video,angry (3),False,00625.npz,93,train
+data\raw\ISL\Videos_Sentence_Level\why are you angry\angry (4).MP4,why are you angry\angry (4).MP4,why are you angry,S4,video,angry (4),False,00626.npz,99,val
+data\raw\ISL\Videos_Sentence_Level\why are you angry\angry (5).MP4,why are you angry\angry (5).MP4,why are you angry,S6,video,angry (5),False,00627.npz,93,train
+data\raw\ISL\Videos_Sentence_Level\why are you angry\angry.MP4,why are you angry\angry.MP4,why are you angry,S2,video,angry,False,00628.npz,79,test
+data\raw\ISL\Videos_Sentence_Level\why are you angry\why are you angry (2).mp4,why are you angry\why are you angry (2).mp4,why are you angry,S1,video,why are you angry (2),True,00629.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\why are you angry\why are you angry.mp4,why are you angry\why are you angry.mp4,why are you angry,S3,video,why are you angry,True,00630.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\why are you crying\crying (2).MP4,why are you crying\crying (2).MP4,why are you crying,S5,video,crying (2),False,00631.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\why are you crying\crying (3).MP4,why are you crying\crying (3).MP4,why are you crying,S7,video,crying (3),False,00632.npz,116,train
+data\raw\ISL\Videos_Sentence_Level\why are you crying\crying (4).MP4,why are you crying\crying (4).MP4,why are you crying,S4,video,crying (4),False,00633.npz,91,val
+data\raw\ISL\Videos_Sentence_Level\why are you crying\crying (5).MP4,why are you crying\crying (5).MP4,why are you crying,S6,video,crying (5),False,00634.npz,100,train
+data\raw\ISL\Videos_Sentence_Level\why are you crying\crying.MP4,why are you crying\crying.MP4,why are you crying,S2,video,crying,False,00635.npz,100,test
+data\raw\ISL\Videos_Sentence_Level\why are you crying\why are you crying (2).mp4,why are you crying\why are you crying (2).mp4,why are you crying,S1,video,why are you crying (2),True,00636.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\why are you crying\why are you crying.mp4,why are you crying\why are you crying.mp4,why are you crying,S3,video,why are you crying,True,00637.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\why are you disappointed\disappointed (2).MP4,why are you disappointed\disappointed (2).MP4,why are you disappointed,S5,video,disappointed (2),False,00638.npz,123,train
+data\raw\ISL\Videos_Sentence_Level\why are you disappointed\disappointed (3).MP4,why are you disappointed\disappointed (3).MP4,why are you disappointed,S7,video,disappointed (3),False,00639.npz,103,train
+data\raw\ISL\Videos_Sentence_Level\why are you disappointed\disappointed (4).MP4,why are you disappointed\disappointed (4).MP4,why are you disappointed,S4,video,disappointed (4),False,00640.npz,99,val
+data\raw\ISL\Videos_Sentence_Level\why are you disappointed\disappointed (5).MP4,why are you disappointed\disappointed (5).MP4,why are you disappointed,S6,video,disappointed (5),False,00641.npz,116,train
+data\raw\ISL\Videos_Sentence_Level\why are you disappointed\disappointed.MP4,why are you disappointed\disappointed.MP4,why are you disappointed,S2,video,disappointed,False,00642.npz,94,test
+data\raw\ISL\Videos_Sentence_Level\why are you disappointed\why are you disappointed (2).mp4,why are you disappointed\why are you disappointed (2).mp4,why are you disappointed,S1,video,why are you disappointed (2),True,00643.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\why are you disappointed\why are you disappointed.mp4,why are you disappointed\why are you disappointed.mp4,why are you disappointed,S3,video,why are you disappointed,True,00644.npz,75,train
+data\raw\ISL\Videos_Sentence_Level\you are bad\bad (2).MP4,you are bad\bad (2).MP4,you are bad,S5,video,bad (2),False,00645.npz,77,train
+data\raw\ISL\Videos_Sentence_Level\you are bad\bad (3).MP4,you are bad\bad (3).MP4,you are bad,S7,video,bad (3),False,00646.npz,76,train
+data\raw\ISL\Videos_Sentence_Level\you are bad\bad (4).MP4,you are bad\bad (4).MP4,you are bad,S4,video,bad (4),False,00647.npz,73,val
+data\raw\ISL\Videos_Sentence_Level\you are bad\bad (5).MP4,you are bad\bad (5).MP4,you are bad,S6,video,bad (5),False,00648.npz,58,train
+data\raw\ISL\Videos_Sentence_Level\you are bad\bad 1.MP4,you are bad\bad 1.MP4,you are bad,S5,video,bad 1,False,00649.npz,101,train
+data\raw\ISL\Videos_Sentence_Level\you are bad\bad.MP4,you are bad\bad.MP4,you are bad,S2,video,bad,False,00650.npz,38,test
+data\raw\ISL\Videos_Sentence_Level\you are bad\you are bad (2).mp4,you are bad\you are bad (2).mp4,you are bad,S1,video,you are bad (2),True,00651.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\you are bad\you are bad.mp4,you are bad\you are bad.mp4,you are bad,S3,video,you are bad,True,00652.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\you are good\good (3).MP4,you are good\good (3).MP4,you are good,S7,video,good (3),False,00654.npz,69,train
+data\raw\ISL\Videos_Sentence_Level\you are good\good (4).MP4,you are good\good (4).MP4,you are good,S4,video,good (4),False,00655.npz,70,val
+data\raw\ISL\Videos_Sentence_Level\you are good\good (5).MP4,you are good\good (5).MP4,you are good,S6,video,good (5),False,00656.npz,76,train
+data\raw\ISL\Videos_Sentence_Level\you are good\good.MP4,you are good\good.MP4,you are good,S2,video,good,False,00657.npz,66,test
+data\raw\ISL\Videos_Sentence_Level\you are good\you are good (2).mp4,you are good\you are good (2).mp4,you are good,S1,video,you are good (2),True,00658.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\you are good\you are good.mp4,you are good\you are good.mp4,you are good,S3,video,you are good,True,00659.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\you are welcome\welcome (2).MP4,you are welcome\welcome (2).MP4,you are welcome,S5,video,welcome (2),False,00660.npz,51,train
+data\raw\ISL\Videos_Sentence_Level\you are welcome\welcome (3).MP4,you are welcome\welcome (3).MP4,you are welcome,S7,video,welcome (3),False,00661.npz,83,train
+data\raw\ISL\Videos_Sentence_Level\you are welcome\welcome (4).MP4,you are welcome\welcome (4).MP4,you are welcome,S4,video,welcome (4),False,00662.npz,66,val
+data\raw\ISL\Videos_Sentence_Level\you are welcome\welcome (5).MP4,you are welcome\welcome (5).MP4,you are welcome,S6,video,welcome (5),False,00663.npz,82,train
+data\raw\ISL\Videos_Sentence_Level\you are welcome\welcome.MP4,you are welcome\welcome.MP4,you are welcome,S2,video,welcome,False,00664.npz,71,test
+data\raw\ISL\Videos_Sentence_Level\you are welcome\you are welcome (2).mp4,you are welcome\you are welcome (2).mp4,you are welcome,S1,video,you are welcome (2),True,00665.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\you are welcome\you are welcome.mp4,you are welcome\you are welcome.mp4,you are welcome,S3,video,you are welcome,True,00666.npz,25,train
+data\raw\ISL\Videos_Sentence_Level\you can do it\can do (2).MP4,you can do it\can do (2).MP4,you can do it,S5,video,can do (2),False,00667.npz,95,train
+data\raw\ISL\Videos_Sentence_Level\you can do it\can do (3).MP4,you can do it\can do (3).MP4,you can do it,S7,video,can do (3),False,00668.npz,98,train
+data\raw\ISL\Videos_Sentence_Level\you can do it\can do (4).MP4,you can do it\can do (4).MP4,you can do it,S4,video,can do (4),False,00669.npz,87,val
+data\raw\ISL\Videos_Sentence_Level\you can do it\can do (5).MP4,you can do it\can do (5).MP4,you can do it,S6,video,can do (5),False,00670.npz,85,train
+data\raw\ISL\Videos_Sentence_Level\you can do it\can do.MP4,you can do it\can do.MP4,you can do it,S2,video,can do,False,00671.npz,95,test
+data\raw\ISL\Videos_Sentence_Level\you can do it\you can do it (2).mp4,you can do it\you can do it (2).mp4,you can do it,S1,video,you can do it (2),True,00672.npz,50,train
+data\raw\ISL\Videos_Sentence_Level\you can do it\you can do it.mp4,you can do it\you can do it.mp4,you can do it,S3,video,you can do it,True,00673.npz,75,train
+"data\raw\ISL\Videos_Sentence_Level\you do anything, i do not care\care.MP4","you do anything, i do not care\care.MP4",you do anything i do not care,S4,video,care,False,00674.npz,169,val
+"data\raw\ISL\Videos_Sentence_Level\you do anything, i do not care\donotcare.MP4","you do anything, i do not care\donotcare.MP4",you do anything i do not care,S2,video,donotcare,False,00675.npz,133,test
+"data\raw\ISL\Videos_Sentence_Level\you do anything, i do not care\dont care (2).MP4","you do anything, i do not care\dont care (2).MP4",you do anything i do not care,S6,video,dont care (2),False,00676.npz,150,train
+"data\raw\ISL\Videos_Sentence_Level\you do anything, i do not care\dont care.MP4","you do anything, i do not care\dont care.MP4",you do anything i do not care,S7,video,dont care,False,00677.npz,186,train
+"data\raw\ISL\Videos_Sentence_Level\you do anything, i do not care\you do anything, i do not care (2).mp4","you do anything, i do not care\you do anything, i do not care (2).mp4",you do anything i do not care,S1,video,"you do anything, i do not care (2)",True,00678.npz,75,train
+"data\raw\ISL\Videos_Sentence_Level\you do anything, i do not care\you do anything, i do not care.mp4","you do anything, i do not care\you do anything, i do not care.mp4",you do anything i do not care,S3,video,"you do anything, i do not care",True,00679.npz,125,train
+"data\raw\ISL\Videos_Sentence_Level\you need a medicine, take this one\medicine (2).MP4","you need a medicine, take this one\medicine (2).MP4",you need a medicine take this one,S5,video,medicine (2),False,00680.npz,118,train
+"data\raw\ISL\Videos_Sentence_Level\you need a medicine, take this one\medicine (3).MP4","you need a medicine, take this one\medicine (3).MP4",you need a medicine take this one,S7,video,medicine (3),False,00681.npz,155,train
+"data\raw\ISL\Videos_Sentence_Level\you need a medicine, take this one\medicine (4).MP4","you need a medicine, take this one\medicine (4).MP4",you need a medicine take this one,S4,video,medicine (4),False,00682.npz,111,val
+"data\raw\ISL\Videos_Sentence_Level\you need a medicine, take this one\medicine (5).MP4","you need a medicine, take this one\medicine (5).MP4",you need a medicine take this one,S6,video,medicine (5),False,00683.npz,115,train
+"data\raw\ISL\Videos_Sentence_Level\you need a medicine, take this one\medicine.MP4","you need a medicine, take this one\medicine.MP4",you need a medicine take this one,S2,video,medicine,False,00684.npz,118,test
+"data\raw\ISL\Videos_Sentence_Level\you need a medicine, take this one\you need a medicine, take this one..mp4","you need a medicine, take this one\you need a medicine, take this one..mp4",you need a medicine take this one,S1,video,"you need a medicine, take this one.",True,00685.npz,50,train
+"data\raw\ISL\Videos_Sentence_Level\you need a medicine, take this one\you need a medicine, take this one.mp4","you need a medicine, take this one\you need a medicine, take this one.mp4",you need a medicine take this one,S3,video,"you need a medicine, take this one",True,00686.npz,75,train
